@@ -1,0 +1,501 @@
+age,systolic,diastolic,heart_rate,spo2,temperature,respiratory_rate,avpu,symptoms,trauma_types,medical_history,allergies,current_medications,case_type
+28,76,51,130,83,39.6,34,Unresponsive,"Fever, Confusion/Disorientation, Fatigue",PTSD,Stroke History,Ibuprofen allergy,Amlodipine,CRITICAL
+89,134,77,87,95,37.2,12,Alert,Fever,PTSD,COPD,Ibuprofen allergy,No current medications,NON-URGENT
+19,126,71,88,97,37.0,19,Alert,Dizziness,Burns,Stroke History,Ibuprofen allergy,Insulin,NON-URGENT
+18,95,61,117,94,39.2,23,Alert,"Cough, Severe Headache",Blunt Force Trauma,Cancer,No known allergies,Amlodipine,URGENT
+19,113,78,63,97,37.4,19,Alert,Confusion/Disorientation,PTSD,Stroke History,Sulfa drugs,No current medications,NON-URGENT
+79,61,49,135,81,39.4,43,Unresponsive,"Abdominal Pain, Fatigue, Confusion/Disorientation",PTSD,COPD,No known allergies,Salbutamol inhaler,CRITICAL
+47,121,78,75,99,37.3,19,Alert,Loss of Consciousness,Acute Stress,Diabetes,Penicillin allergy,Metformin,NON-URGENT
+45,116,85,70,99,37.0,18,Alert,Cough,Penetrating Trauma,Hypertension,Sulfa drugs,No current medications,NON-URGENT
+53,74,43,141,82,40.4,44,Pain,"Rash, Nausea/Vomiting, Severe Headache",Blunt Force Trauma,Hypertension,No known allergies,Salbutamol inhaler,CRITICAL
+74,81,42,141,85,39.3,35,Unresponsive,"Loss of Consciousness, Dizziness, Fever",Burns,Liver Disease,Seafood allergy,Insulin,CRITICAL
+18,93,61,109,93,39.0,22,Alert,"Loss of Consciousness, Cough",Penetrating Trauma,Diabetes,Penicillin allergy,Insulin,URGENT
+54,123,76,93,98,36.9,15,Alert,Nausea/Vomiting,Blunt Force Trauma,Asthma,Penicillin allergy,Amlodipine,NON-URGENT
+37,91,66,114,94,38.7,24,Alert,"Confusion/Disorientation, Nausea/Vomiting",Burns,Kidney Disease,Penicillin allergy,Insulin,URGENT
+46,93,60,102,94,39.3,27,Alert,"Severe Headache, Shortness of Breath",Blunt Force Trauma,COPD,Seafood allergy,No current medications,URGENT
+56,136,70,62,97,36.7,17,Alert,Severe Headache,PTSD,Seizures,Ibuprofen allergy,No current medications,NON-URGENT
+34,123,72,72,96,37.0,14,Alert,Dizziness,PTSD,COPD,Penicillin allergy,Amlodipine,NON-URGENT
+18,129,76,62,95,36.8,16,Alert,Confusion/Disorientation,PTSD,Liver Disease,Penicillin allergy,Salbutamol inhaler,NON-URGENT
+64,125,75,60,98,37.0,19,Alert,Fatigue,PTSD,Liver Disease,Seafood allergy,Insulin,NON-URGENT
+22,60,42,166,84,40.4,30,Pain,"Cough, Chest Pain, Nausea/Vomiting",Penetrating Trauma,Stroke History,Seafood allergy,Metformin,CRITICAL
+80,120,81,70,98,36.8,15,Alert,Severe Headache,Penetrating Trauma,Hypertension,Ibuprofen allergy,Amlodipine,NON-URGENT
+39,96,68,124,92,38.8,29,Alert,"Severe Headache, Nausea/Vomiting",Blunt Force Trauma,Diabetes,No known allergies,No current medications,URGENT
+79,63,53,160,85,39.7,43,Pain,"Loss of Consciousness, Fever, Chest Pain",Blunt Force Trauma,Asthma,No known allergies,Salbutamol inhaler,CRITICAL
+55,83,40,153,80,40.9,33,Pain,"Rash, Shortness of Breath, Abdominal Pain",Blunt Force Trauma,Liver Disease,Seafood allergy,Insulin,CRITICAL
+46,111,88,96,95,37.2,13,Alert,Fatigue,PTSD,Liver Disease,Sulfa drugs,Salbutamol inhaler,NON-URGENT
+56,92,66,120,91,38.6,26,Alert,"Cough, Abdominal Pain",Acute Stress,Kidney Disease,Sulfa drugs,Amlodipine,URGENT
+28,90,62,120,93,39.2,25,Alert,"Dizziness, Fatigue",Acute Stress,Seizures,Seafood allergy,Metformin,URGENT
+51,95,61,127,92,38.6,25,Alert,"Cough, Chest Pain",Burns,Kidney Disease,Penicillin allergy,Salbutamol inhaler,URGENT
+32,122,72,63,96,37.0,17,Alert,Loss of Consciousness,Burns,Kidney Disease,No known allergies,Amlodipine,NON-URGENT
+66,113,72,79,95,37.0,17,Alert,Dizziness,Burns,Hypertension,Ibuprofen allergy,Salbutamol inhaler,NON-URGENT
+20,75,55,162,78,39.6,35,Unresponsive,"Cough, Abdominal Pain, Shortness of Breath",Acute Stress,Cancer,Penicillin allergy,Metformin,CRITICAL
+37,97,68,116,93,39.5,26,Alert,"Abdominal Pain, Cough",Blunt Force Trauma,Kidney Disease,Ibuprofen allergy,Metformin,URGENT
+63,102,79,93,99,36.7,12,Alert,Severe Headache,Burns,COPD,No known allergies,Salbutamol inhaler,NON-URGENT
+55,64,48,146,78,40.2,37,Pain,"Fatigue, Rash, Fever",PTSD,Hypertension,Penicillin allergy,No current medications,CRITICAL
+61,95,66,125,91,39.2,22,Alert,"Severe Headache, Confusion/Disorientation",Burns,Diabetes,Ibuprofen allergy,Insulin,URGENT
+57,99,61,105,94,38.3,25,Alert,"Fatigue, Chest Pain",Acute Stress,Cancer,Sulfa drugs,Amlodipine,URGENT
+46,87,44,165,86,39.6,34,Unresponsive,"Rash, Nausea/Vomiting, Fatigue",Acute Stress,Diabetes,Sulfa drugs,Metformin,CRITICAL
+39,93,63,121,90,38.6,27,Alert,"Nausea/Vomiting, Abdominal Pain",Burns,Stroke History,Sulfa drugs,Amlodipine,URGENT
+83,76,49,146,74,41.0,34,Pain,"Abdominal Pain, Loss of Consciousness, Confusion/Disorientation",Blunt Force Trauma,COPD,Sulfa drugs,Insulin,CRITICAL
+35,98,63,112,93,39.2,24,Alert,"Fatigue, Confusion/Disorientation",PTSD,Stroke History,Seafood allergy,Amlodipine,URGENT
+47,91,66,111,91,38.5,23,Alert,"Severe Headache, Fever",Burns,Seizures,Sulfa drugs,Insulin,URGENT
+55,90,67,120,91,39.0,22,Alert,"Confusion/Disorientation, Fatigue",Burns,Hypertension,Penicillin allergy,Insulin,URGENT
+44,73,45,167,82,40.0,37,Pain,"Abdominal Pain, Fever, Nausea/Vomiting",PTSD,Heart Disease,Seafood allergy,Amlodipine,CRITICAL
+32,96,64,127,90,39.0,23,Alert,"Shortness of Breath, Severe Headache",Blunt Force Trauma,Kidney Disease,Ibuprofen allergy,Salbutamol inhaler,URGENT
+42,129,78,93,99,36.8,19,Alert,Loss of Consciousness,Penetrating Trauma,Stroke History,Seafood allergy,Insulin,NON-URGENT
+81,94,63,107,92,39.4,29,Alert,"Dizziness, Cough",Burns,Liver Disease,Sulfa drugs,Salbutamol inhaler,URGENT
+69,124,82,77,96,36.6,18,Alert,Fever,PTSD,Heart Disease,No known allergies,Insulin,NON-URGENT
+64,107,82,82,98,37.4,17,Alert,Rash,PTSD,Seizures,Ibuprofen allergy,Metformin,NON-URGENT
+79,88,53,157,74,39.2,43,Pain,"Dizziness, Loss of Consciousness, Confusion/Disorientation",Acute Stress,Heart Disease,Seafood allergy,Amlodipine,CRITICAL
+70,138,72,67,97,36.5,18,Alert,Confusion/Disorientation,Acute Stress,Stroke History,Seafood allergy,No current medications,NON-URGENT
+89,127,86,61,95,36.6,14,Alert,Nausea/Vomiting,Acute Stress,Heart Disease,Sulfa drugs,Salbutamol inhaler,NON-URGENT
+26,112,84,82,98,36.6,13,Alert,Fatigue,PTSD,Cancer,Ibuprofen allergy,Salbutamol inhaler,NON-URGENT
+42,95,67,109,93,39.3,28,Alert,"Shortness of Breath, Dizziness",PTSD,Kidney Disease,Penicillin allergy,Insulin,URGENT
+84,60,54,134,80,39.5,31,Unresponsive,"Cough, Fatigue, Rash",Blunt Force Trauma,Liver Disease,Penicillin allergy,No current medications,CRITICAL
+18,81,56,159,75,40.5,33,Pain,"Fever, Severe Headache, Rash",Burns,Diabetes,Sulfa drugs,Insulin,CRITICAL
+50,132,79,82,99,37.2,16,Alert,Loss of Consciousness,Penetrating Trauma,Heart Disease,Ibuprofen allergy,Salbutamol inhaler,NON-URGENT
+46,74,43,153,84,40.6,34,Pain,"Rash, Cough, Nausea/Vomiting",Acute Stress,Asthma,No known allergies,Insulin,CRITICAL
+41,71,53,135,72,40.5,34,Unresponsive,"Abdominal Pain, Loss of Consciousness, Nausea/Vomiting",PTSD,Stroke History,No known allergies,Metformin,CRITICAL
+79,118,88,84,95,37.2,19,Alert,Loss of Consciousness,Acute Stress,Seizures,Sulfa drugs,Amlodipine,NON-URGENT
+70,81,40,169,84,39.8,38,Unresponsive,"Rash, Abdominal Pain, Shortness of Breath",Burns,Cancer,Ibuprofen allergy,Metformin,CRITICAL
+72,108,74,76,99,36.8,18,Alert,Loss of Consciousness,Blunt Force Trauma,Diabetes,Ibuprofen allergy,Salbutamol inhaler,NON-URGENT
+46,122,75,63,96,37.3,12,Alert,Rash,PTSD,Kidney Disease,Penicillin allergy,Amlodipine,NON-URGENT
+88,138,78,94,96,37.1,14,Alert,Nausea/Vomiting,Acute Stress,Hypertension,Penicillin allergy,No current medications,NON-URGENT
+47,62,47,145,82,40.9,39,Unresponsive,"Severe Headache, Rash, Nausea/Vomiting",Blunt Force Trauma,Diabetes,Seafood allergy,Salbutamol inhaler,CRITICAL
+55,114,86,88,96,37.2,17,Alert,Fever,Blunt Force Trauma,Cancer,Ibuprofen allergy,Salbutamol inhaler,NON-URGENT
+46,89,44,152,76,39.8,40,Pain,"Chest Pain, Abdominal Pain, Rash",Blunt Force Trauma,Hypertension,Ibuprofen allergy,Metformin,CRITICAL
+78,85,58,148,74,39.7,39,Pain,"Loss of Consciousness, Severe Headache, Nausea/Vomiting",Blunt Force Trauma,Heart Disease,Penicillin allergy,Insulin,CRITICAL
+48,98,60,108,90,39.3,29,Alert,"Shortness of Breath, Nausea/Vomiting",PTSD,COPD,Sulfa drugs,No current medications,URGENT
+53,80,45,161,82,39.1,34,Unresponsive,"Chest Pain, Dizziness, Cough",PTSD,Hypertension,No known allergies,Salbutamol inhaler,CRITICAL
+56,62,51,154,73,40.9,38,Unresponsive,"Confusion/Disorientation, Severe Headache, Cough",Acute Stress,Heart Disease,Seafood allergy,Metformin,CRITICAL
+51,85,50,167,71,39.9,40,Pain,"Dizziness, Cough, Fever",PTSD,Stroke History,Seafood allergy,Insulin,CRITICAL
+37,98,64,102,91,38.2,23,Alert,"Dizziness, Fatigue",Blunt Force Trauma,Diabetes,Penicillin allergy,Insulin,URGENT
+34,96,66,125,92,39.0,22,Alert,"Rash, Severe Headache",Burns,Cancer,No known allergies,Salbutamol inhaler,URGENT
+26,90,67,110,94,39.1,26,Alert,"Confusion/Disorientation, Cough",Acute Stress,Cancer,Penicillin allergy,Metformin,URGENT
+78,118,88,84,99,37.1,12,Alert,Abdominal Pain,PTSD,Asthma,No known allergies,Insulin,NON-URGENT
+18,114,74,72,99,37.3,12,Alert,Rash,Acute Stress,Cancer,Ibuprofen allergy,No current medications,NON-URGENT
+77,95,69,121,91,38.7,29,Alert,"Shortness of Breath, Chest Pain",PTSD,Asthma,Seafood allergy,Salbutamol inhaler,URGENT
+45,137,89,88,97,36.7,18,Alert,Chest Pain,Burns,Stroke History,Seafood allergy,Amlodipine,NON-URGENT
+84,84,42,153,77,39.2,44,Pain,"Confusion/Disorientation, Shortness of Breath, Cough",Burns,Cancer,Seafood allergy,No current medications,CRITICAL
+52,96,65,116,92,38.5,22,Alert,"Fever, Nausea/Vomiting",PTSD,Stroke History,Seafood allergy,Salbutamol inhaler,URGENT
+40,93,66,105,91,39.1,25,Alert,"Confusion/Disorientation, Cough",PTSD,Stroke History,Ibuprofen allergy,No current medications,URGENT
+50,122,77,70,96,36.9,17,Alert,Loss of Consciousness,PTSD,Seizures,Penicillin allergy,No current medications,NON-URGENT
+50,91,69,124,91,38.2,26,Alert,"Confusion/Disorientation, Fever",Acute Stress,Cancer,Ibuprofen allergy,Insulin,URGENT
+22,90,67,119,92,39.4,27,Alert,"Abdominal Pain, Rash",Blunt Force Trauma,Kidney Disease,Penicillin allergy,Amlodipine,URGENT
+55,63,50,156,74,40.7,43,Pain,"Rash, Fever, Severe Headache",Burns,Hypertension,No known allergies,Salbutamol inhaler,CRITICAL
+67,82,42,159,86,40.7,41,Unresponsive,"Chest Pain, Severe Headache, Dizziness",Blunt Force Trauma,Heart Disease,Ibuprofen allergy,Amlodipine,CRITICAL
+57,60,58,166,81,39.8,30,Pain,"Severe Headache, Loss of Consciousness, Chest Pain",PTSD,Hypertension,Sulfa drugs,Insulin,CRITICAL
+83,78,45,162,84,40.2,30,Pain,"Fatigue, Dizziness, Rash",Penetrating Trauma,Heart Disease,Sulfa drugs,Metformin,CRITICAL
+29,100,77,82,95,36.5,16,Alert,Shortness of Breath,Penetrating Trauma,Stroke History,Sulfa drugs,Insulin,NON-URGENT
+55,127,72,90,97,36.9,12,Alert,Fever,Blunt Force Trauma,Hypertension,Penicillin allergy,Amlodipine,NON-URGENT
+43,98,68,100,92,39.2,27,Alert,"Abdominal Pain, Fever",Burns,Stroke History,Penicillin allergy,Salbutamol inhaler,URGENT
+71,110,80,60,95,37.4,17,Alert,Cough,PTSD,Seizures,Seafood allergy,No current medications,NON-URGENT
+79,64,40,151,75,39.7,33,Pain,"Fatigue, Dizziness, Shortness of Breath",Blunt Force Trauma,Asthma,Ibuprofen allergy,Metformin,CRITICAL
+27,138,71,88,95,37.1,14,Alert,Abdominal Pain,Penetrating Trauma,Seizures,Ibuprofen allergy,Metformin,NON-URGENT
+70,98,65,126,91,38.9,29,Alert,"Severe Headache, Loss of Consciousness",Penetrating Trauma,Cancer,Penicillin allergy,Amlodipine,URGENT
+63,92,64,123,93,39.5,24,Alert,"Cough, Confusion/Disorientation",PTSD,COPD,Seafood allergy,No current medications,URGENT
+23,92,69,102,91,38.8,21,Alert,"Rash, Cough",Penetrating Trauma,Stroke History,Penicillin allergy,Salbutamol inhaler,URGENT
+68,98,60,127,90,38.1,26,Alert,"Nausea/Vomiting, Cough",Penetrating Trauma,Stroke History,Ibuprofen allergy,Metformin,URGENT
+21,87,52,161,76,40.0,42,Pain,"Rash, Fever, Cough",Blunt Force Trauma,Diabetes,No known allergies,Amlodipine,CRITICAL
+67,91,67,126,92,38.0,29,Alert,"Rash, Dizziness",Blunt Force Trauma,COPD,Penicillin allergy,Salbutamol inhaler,URGENT
+78,91,64,108,90,38.5,21,Alert,"Shortness of Breath, Fatigue",PTSD,Asthma,Ibuprofen allergy,Salbutamol inhaler,URGENT
+87,94,64,107,91,39.0,23,Alert,"Chest Pain, Nausea/Vomiting",Acute Stress,Liver Disease,Ibuprofen allergy,Insulin,URGENT
+78,118,75,62,97,36.5,18,Alert,Rash,Acute Stress,Asthma,Seafood allergy,Insulin,NON-URGENT
+84,94,61,110,90,38.6,29,Alert,"Fever, Fatigue",Burns,Hypertension,Ibuprofen allergy,Salbutamol inhaler,URGENT
+69,69,51,153,84,39.3,37,Pain,"Fever, Shortness of Breath, Fatigue",Burns,Asthma,Ibuprofen allergy,Insulin,CRITICAL
+72,98,66,115,91,38.1,29,Alert,"Chest Pain, Shortness of Breath",Acute Stress,Liver Disease,Ibuprofen allergy,Insulin,URGENT
+31,92,67,109,92,39.2,24,Alert,"Fatigue, Fever",Penetrating Trauma,Heart Disease,Seafood allergy,No current medications,URGENT
+85,112,84,76,99,37.5,17,Alert,Dizziness,Blunt Force Trauma,Liver Disease,Seafood allergy,Insulin,NON-URGENT
+22,93,62,106,92,38.3,25,Alert,"Chest Pain, Loss of Consciousness",Penetrating Trauma,Stroke History,Sulfa drugs,Metformin,URGENT
+40,131,75,95,97,36.7,19,Alert,Cough,Penetrating Trauma,Kidney Disease,Ibuprofen allergy,Amlodipine,NON-URGENT
+83,98,60,112,93,38.5,27,Alert,"Fever, Abdominal Pain",Burns,Diabetes,Penicillin allergy,Amlodipine,URGENT
+86,85,55,131,70,39.2,41,Pain,"Rash, Fatigue, Chest Pain",Blunt Force Trauma,Kidney Disease,Penicillin allergy,No current medications,CRITICAL
+89,95,68,106,90,39.1,28,Alert,"Chest Pain, Nausea/Vomiting",Penetrating Trauma,Asthma,Seafood allergy,No current medications,URGENT
+18,80,44,166,79,40.7,30,Unresponsive,"Confusion/Disorientation, Rash, Fatigue",Burns,Seizures,Penicillin allergy,Insulin,CRITICAL
+68,101,85,61,96,37.0,19,Alert,Loss of Consciousness,Penetrating Trauma,Diabetes,Penicillin allergy,Salbutamol inhaler,NON-URGENT
+29,91,63,105,91,39.5,26,Alert,"Confusion/Disorientation, Loss of Consciousness",Acute Stress,Hypertension,No known allergies,Insulin,URGENT
+41,83,43,154,73,39.4,38,Unresponsive,"Cough, Shortness of Breath, Nausea/Vomiting",Burns,Asthma,No known allergies,Amlodipine,CRITICAL
+88,97,65,106,90,38.5,21,Alert,"Confusion/Disorientation, Shortness of Breath",Acute Stress,Stroke History,No known allergies,Amlodipine,URGENT
+48,96,64,110,94,39.3,23,Alert,"Severe Headache, Fever",Burns,Kidney Disease,Ibuprofen allergy,Salbutamol inhaler,URGENT
+50,111,85,80,98,37.3,17,Alert,Abdominal Pain,Acute Stress,Seizures,Sulfa drugs,Salbutamol inhaler,NON-URGENT
+77,139,76,80,96,37.1,15,Alert,Rash,Penetrating Trauma,Asthma,Sulfa drugs,Salbutamol inhaler,NON-URGENT
+69,93,64,112,92,38.2,24,Alert,"Loss of Consciousness, Fatigue",Penetrating Trauma,Kidney Disease,Seafood allergy,No current medications,URGENT
+88,98,60,128,94,38.2,22,Alert,"Abdominal Pain, Nausea/Vomiting",Penetrating Trauma,Cancer,No known allergies,No current medications,URGENT
+89,135,84,68,97,37.3,18,Alert,Cough,Blunt Force Trauma,Seizures,No known allergies,Metformin,NON-URGENT
+53,119,87,77,96,37.2,12,Alert,Nausea/Vomiting,Blunt Force Trauma,Diabetes,No known allergies,No current medications,NON-URGENT
+72,103,81,62,98,37.5,13,Alert,Chest Pain,PTSD,Stroke History,Sulfa drugs,Metformin,NON-URGENT
+75,101,78,72,95,37.1,17,Alert,Fever,Acute Stress,COPD,Seafood allergy,Metformin,NON-URGENT
+19,80,58,148,73,40.3,31,Pain,"Severe Headache, Nausea/Vomiting, Rash",Acute Stress,Seizures,No known allergies,Salbutamol inhaler,CRITICAL
+18,76,56,131,71,39.8,36,Pain,"Shortness of Breath, Confusion/Disorientation, Dizziness",PTSD,Kidney Disease,Ibuprofen allergy,Salbutamol inhaler,CRITICAL
+51,67,46,132,79,39.5,43,Unresponsive,"Severe Headache, Shortness of Breath, Chest Pain",Blunt Force Trauma,Heart Disease,No known allergies,Insulin,CRITICAL
+50,90,69,107,91,38.5,22,Alert,"Dizziness, Fatigue",Penetrating Trauma,Kidney Disease,Ibuprofen allergy,Metformin,URGENT
+38,96,61,129,92,38.6,26,Alert,"Confusion/Disorientation, Abdominal Pain",Acute Stress,Liver Disease,Seafood allergy,Salbutamol inhaler,URGENT
+50,76,59,153,81,39.8,41,Pain,"Cough, Dizziness, Rash",PTSD,Asthma,Ibuprofen allergy,Salbutamol inhaler,CRITICAL
+26,120,72,73,98,37.4,18,Alert,Fatigue,PTSD,Cancer,Penicillin allergy,Salbutamol inhaler,NON-URGENT
+87,103,73,77,97,36.9,12,Alert,Fatigue,Acute Stress,Heart Disease,Sulfa drugs,Amlodipine,NON-URGENT
+80,95,62,129,91,38.6,22,Alert,"Rash, Loss of Consciousness",Burns,Heart Disease,No known allergies,Salbutamol inhaler,URGENT
+33,112,87,96,99,36.9,13,Alert,Severe Headache,Burns,Kidney Disease,Sulfa drugs,Salbutamol inhaler,NON-URGENT
+48,95,60,106,93,38.3,25,Alert,"Fatigue, Confusion/Disorientation",Acute Stress,Stroke History,Seafood allergy,Metformin,URGENT
+20,105,88,70,96,37.3,15,Alert,Loss of Consciousness,Acute Stress,Seizures,Penicillin allergy,Metformin,NON-URGENT
+85,98,61,114,91,38.0,24,Alert,"Chest Pain, Fatigue",PTSD,Heart Disease,Ibuprofen allergy,Salbutamol inhaler,URGENT
+72,78,41,155,75,39.5,33,Pain,"Loss of Consciousness, Confusion/Disorientation, Shortness of Breath",PTSD,Diabetes,No known allergies,Metformin,CRITICAL
+80,93,65,106,91,38.2,24,Alert,"Loss of Consciousness, Abdominal Pain",Acute Stress,Diabetes,Penicillin allergy,Insulin,URGENT
+55,98,66,116,93,38.4,29,Alert,"Dizziness, Severe Headache",Acute Stress,Asthma,Sulfa drugs,Amlodipine,URGENT
+35,100,70,79,97,36.5,15,Alert,Severe Headache,Penetrating Trauma,Liver Disease,Ibuprofen allergy,Amlodipine,NON-URGENT
+75,82,50,140,87,40.9,38,Pain,"Chest Pain, Nausea/Vomiting, Dizziness",Penetrating Trauma,Kidney Disease,Ibuprofen allergy,Amlodipine,CRITICAL
+31,63,52,154,87,40.6,36,Pain,"Fever, Chest Pain, Nausea/Vomiting",Burns,Kidney Disease,Ibuprofen allergy,Insulin,CRITICAL
+89,92,64,111,90,38.7,28,Alert,"Nausea/Vomiting, Shortness of Breath",PTSD,Kidney Disease,No known allergies,Salbutamol inhaler,URGENT
+80,133,72,62,98,37.1,12,Alert,Fever,PTSD,Stroke History,Ibuprofen allergy,Insulin,NON-URGENT
+57,105,77,78,98,37.0,12,Alert,Rash,Burns,Stroke History,No known allergies,Amlodipine,NON-URGENT
+48,93,67,121,93,38.1,25,Alert,"Cough, Fatigue",PTSD,Cancer,No known allergies,Salbutamol inhaler,URGENT
+63,99,67,114,90,38.0,28,Alert,"Shortness of Breath, Rash",Acute Stress,Heart Disease,No known allergies,Salbutamol inhaler,URGENT
+19,109,81,69,99,36.9,19,Alert,Severe Headache,Acute Stress,COPD,Seafood allergy,Metformin,NON-URGENT
+70,92,69,118,93,39.1,27,Alert,"Loss of Consciousness, Fatigue",Penetrating Trauma,Seizures,Sulfa drugs,Amlodipine,URGENT
+67,81,55,168,79,40.6,32,Pain,"Loss of Consciousness, Abdominal Pain, Shortness of Breath",Acute Stress,Kidney Disease,Ibuprofen allergy,No current medications,CRITICAL
+56,79,44,141,85,39.2,34,Unresponsive,"Fatigue, Chest Pain, Nausea/Vomiting",Penetrating Trauma,COPD,Ibuprofen allergy,No current medications,CRITICAL
+36,98,63,101,94,39.1,24,Alert,"Nausea/Vomiting, Cough",Blunt Force Trauma,Asthma,Sulfa drugs,Metformin,URGENT
+85,95,68,112,94,38.2,25,Alert,"Severe Headache, Dizziness",Burns,Seizures,Seafood allergy,Amlodipine,URGENT
+31,99,66,116,91,38.9,27,Alert,"Loss of Consciousness, Confusion/Disorientation",PTSD,Seizures,Seafood allergy,Amlodipine,URGENT
+61,69,46,146,76,39.2,43,Unresponsive,"Nausea/Vomiting, Fever, Shortness of Breath",Acute Stress,Liver Disease,Penicillin allergy,No current medications,CRITICAL
+77,134,82,68,99,37.4,17,Alert,Chest Pain,PTSD,COPD,Ibuprofen allergy,Insulin,NON-URGENT
+46,92,69,122,91,38.2,22,Alert,"Abdominal Pain, Fever",Penetrating Trauma,Cancer,Sulfa drugs,Insulin,URGENT
+76,125,83,86,96,36.9,17,Alert,Fatigue,PTSD,Stroke History,Penicillin allergy,Metformin,NON-URGENT
+66,116,71,87,96,37.0,18,Alert,Rash,Penetrating Trauma,Diabetes,Sulfa drugs,Metformin,NON-URGENT
+72,69,55,144,84,40.2,41,Unresponsive,"Shortness of Breath, Confusion/Disorientation, Dizziness",Burns,Hypertension,No known allergies,No current medications,CRITICAL
+20,80,55,135,86,40.1,34,Pain,"Fever, Shortness of Breath, Fatigue",Penetrating Trauma,Heart Disease,Sulfa drugs,Salbutamol inhaler,CRITICAL
+22,99,68,116,91,39.2,26,Alert,"Rash, Severe Headache",Penetrating Trauma,Hypertension,Ibuprofen allergy,Salbutamol inhaler,URGENT
+29,65,47,152,84,39.6,40,Pain,"Abdominal Pain, Severe Headache, Fatigue",Acute Stress,Kidney Disease,Seafood allergy,Amlodipine,CRITICAL
+83,84,40,166,70,39.1,35,Unresponsive,"Nausea/Vomiting, Abdominal Pain, Dizziness",Blunt Force Trauma,Cancer,Sulfa drugs,Salbutamol inhaler,CRITICAL
+30,120,77,60,98,36.6,14,Alert,Shortness of Breath,Burns,Kidney Disease,Ibuprofen allergy,No current medications,NON-URGENT
+88,129,84,94,97,36.7,13,Alert,Severe Headache,Penetrating Trauma,COPD,No known allergies,Insulin,NON-URGENT
+26,78,56,165,81,40.9,32,Unresponsive,"Nausea/Vomiting, Dizziness, Loss of Consciousness",Acute Stress,Stroke History,Seafood allergy,Insulin,CRITICAL
+32,82,58,154,86,39.1,35,Unresponsive,"Abdominal Pain, Confusion/Disorientation, Cough",Burns,Kidney Disease,Sulfa drugs,Insulin,CRITICAL
+70,94,60,116,92,38.1,24,Alert,"Severe Headache, Cough",PTSD,Kidney Disease,Penicillin allergy,Amlodipine,URGENT
+77,67,55,147,84,40.7,39,Unresponsive,"Shortness of Breath, Abdominal Pain, Rash",Penetrating Trauma,Kidney Disease,Ibuprofen allergy,Salbutamol inhaler,CRITICAL
+77,92,60,124,93,38.8,28,Alert,"Cough, Rash",PTSD,COPD,Sulfa drugs,No current medications,URGENT
+68,83,45,131,80,40.7,35,Pain,"Cough, Fatigue, Severe Headache",Penetrating Trauma,Liver Disease,Seafood allergy,No current medications,CRITICAL
+78,92,65,101,93,38.5,21,Alert,"Rash, Shortness of Breath",Penetrating Trauma,Diabetes,Sulfa drugs,No current medications,URGENT
+42,98,61,111,91,39.2,28,Alert,"Chest Pain, Confusion/Disorientation",Burns,Kidney Disease,Penicillin allergy,Metformin,URGENT
+77,90,65,108,93,38.7,22,Alert,"Shortness of Breath, Nausea/Vomiting",Penetrating Trauma,Cancer,Sulfa drugs,Metformin,URGENT
+37,126,74,84,97,37.0,12,Alert,Fever,PTSD,Hypertension,No known allergies,Metformin,NON-URGENT
+35,84,56,142,73,39.7,38,Unresponsive,"Dizziness, Chest Pain, Abdominal Pain",Burns,Stroke History,Seafood allergy,Salbutamol inhaler,CRITICAL
+70,77,43,154,83,40.6,38,Unresponsive,"Loss of Consciousness, Rash, Fever",Penetrating Trauma,Seizures,Penicillin allergy,Metformin,CRITICAL
+41,62,56,164,85,39.3,30,Pain,"Severe Headache, Confusion/Disorientation, Abdominal Pain",Penetrating Trauma,Liver Disease,Sulfa drugs,Metformin,CRITICAL
+40,78,56,148,74,39.4,43,Unresponsive,"Confusion/Disorientation, Fever, Dizziness",Acute Stress,Seizures,Penicillin allergy,Salbutamol inhaler,CRITICAL
+43,83,53,155,83,39.9,42,Unresponsive,"Nausea/Vomiting, Severe Headache, Rash",PTSD,Liver Disease,Penicillin allergy,Salbutamol inhaler,CRITICAL
+25,96,63,107,94,39.3,23,Alert,"Fatigue, Confusion/Disorientation",Burns,Hypertension,Sulfa drugs,Salbutamol inhaler,URGENT
+59,74,43,151,71,40.1,37,Unresponsive,"Chest Pain, Abdominal Pain, Nausea/Vomiting",Penetrating Trauma,Stroke History,No known allergies,Salbutamol inhaler,CRITICAL
+41,66,58,152,80,39.9,34,Pain,"Rash, Dizziness, Chest Pain",Blunt Force Trauma,Diabetes,Sulfa drugs,Insulin,CRITICAL
+42,68,49,155,78,39.2,33,Pain,"Chest Pain, Confusion/Disorientation, Nausea/Vomiting",Blunt Force Trauma,Cancer,Penicillin allergy,Insulin,CRITICAL
+51,95,61,120,91,38.9,26,Alert,"Dizziness, Fever",Blunt Force Trauma,Liver Disease,No known allergies,No current medications,URGENT
+43,81,40,147,84,39.3,34,Unresponsive,"Cough, Fatigue, Loss of Consciousness",PTSD,Kidney Disease,Seafood allergy,Amlodipine,CRITICAL
+57,67,49,157,78,39.8,42,Pain,"Nausea/Vomiting, Fatigue, Shortness of Breath",Burns,Cancer,No known allergies,No current medications,CRITICAL
+38,114,78,78,96,36.7,17,Alert,Chest Pain,Acute Stress,Stroke History,Ibuprofen allergy,Metformin,NON-URGENT
+86,94,64,126,93,38.6,29,Alert,"Rash, Dizziness",Penetrating Trauma,Heart Disease,Sulfa drugs,No current medications,URGENT
+49,96,64,116,94,39.0,27,Alert,"Cough, Abdominal Pain",Burns,Liver Disease,Ibuprofen allergy,Metformin,URGENT
+78,94,65,114,90,38.8,24,Alert,"Rash, Confusion/Disorientation",Acute Stress,Cancer,Seafood allergy,Amlodipine,URGENT
+59,135,74,80,95,36.9,19,Alert,Chest Pain,PTSD,Kidney Disease,Seafood allergy,Amlodipine,NON-URGENT
+19,93,60,122,91,38.5,29,Alert,"Fever, Chest Pain",Blunt Force Trauma,Liver Disease,Seafood allergy,No current medications,URGENT
+18,63,41,160,79,40.3,39,Pain,"Nausea/Vomiting, Fatigue, Rash",Blunt Force Trauma,Kidney Disease,Sulfa drugs,Amlodipine,CRITICAL
+88,87,52,158,84,39.3,38,Unresponsive,"Severe Headache, Nausea/Vomiting, Confusion/Disorientation",Acute Stress,Asthma,Seafood allergy,Amlodipine,CRITICAL
+30,97,62,115,93,39.3,29,Alert,"Shortness of Breath, Fever",Acute Stress,Hypertension,Sulfa drugs,Metformin,URGENT
+59,71,56,167,76,39.9,37,Unresponsive,"Dizziness, Nausea/Vomiting, Confusion/Disorientation",Blunt Force Trauma,COPD,Ibuprofen allergy,Metformin,CRITICAL
+73,76,56,141,76,40.0,30,Pain,"Confusion/Disorientation, Rash, Loss of Consciousness",Penetrating Trauma,Cancer,Ibuprofen allergy,Salbutamol inhaler,CRITICAL
+66,136,87,64,97,37.2,16,Alert,Cough,PTSD,Stroke History,Seafood allergy,Salbutamol inhaler,NON-URGENT
+81,138,81,83,98,36.9,14,Alert,Cough,Acute Stress,Asthma,Sulfa drugs,Metformin,NON-URGENT
+77,98,64,109,93,38.9,26,Alert,"Abdominal Pain, Cough",Acute Stress,Cancer,Seafood allergy,No current medications,URGENT
+87,133,78,83,98,37.2,15,Alert,Rash,Acute Stress,Liver Disease,Ibuprofen allergy,No current medications,NON-URGENT
+71,97,63,116,92,38.4,23,Alert,"Rash, Loss of Consciousness",Blunt Force Trauma,COPD,Sulfa drugs,Amlodipine,URGENT
+87,68,44,135,71,39.5,40,Unresponsive,"Shortness of Breath, Chest Pain, Rash",Penetrating Trauma,Asthma,No known allergies,No current medications,CRITICAL
+79,62,44,134,88,40.3,39,Pain,"Dizziness, Shortness of Breath, Loss of Consciousness",Penetrating Trauma,Cancer,No known allergies,Metformin,CRITICAL
+78,92,60,125,93,39.1,22,Alert,"Severe Headache, Cough",PTSD,Diabetes,No known allergies,Insulin,URGENT
+83,67,58,147,70,40.6,44,Pain,"Rash, Abdominal Pain, Shortness of Breath",Penetrating Trauma,Stroke History,Seafood allergy,Insulin,CRITICAL
+50,91,64,114,90,39.1,22,Alert,"Loss of Consciousness, Chest Pain",Acute Stress,Cancer,No known allergies,Amlodipine,URGENT
+48,118,86,78,99,37.2,13,Alert,Abdominal Pain,Blunt Force Trauma,Seizures,Seafood allergy,Salbutamol inhaler,NON-URGENT
+35,94,61,110,91,38.5,28,Alert,"Severe Headache, Dizziness",Blunt Force Trauma,Heart Disease,Ibuprofen allergy,Salbutamol inhaler,URGENT
+31,117,80,79,99,36.6,15,Alert,Confusion/Disorientation,Blunt Force Trauma,Asthma,Penicillin allergy,Amlodipine,NON-URGENT
+52,68,40,137,80,39.4,37,Unresponsive,"Rash, Dizziness, Fever",Penetrating Trauma,Asthma,Seafood allergy,Salbutamol inhaler,CRITICAL
+18,79,48,162,77,39.8,31,Unresponsive,"Chest Pain, Severe Headache, Dizziness",PTSD,Diabetes,No known allergies,Salbutamol inhaler,CRITICAL
+18,131,78,71,97,37.0,19,Alert,Fatigue,PTSD,Liver Disease,Seafood allergy,No current medications,NON-URGENT
+52,72,49,168,83,40.1,34,Unresponsive,"Rash, Confusion/Disorientation, Chest Pain",PTSD,Hypertension,Sulfa drugs,Salbutamol inhaler,CRITICAL
+76,108,70,84,97,36.6,12,Alert,Cough,Burns,Heart Disease,Sulfa drugs,Insulin,NON-URGENT
+39,126,87,90,97,36.7,15,Alert,Chest Pain,Burns,Kidney Disease,Seafood allergy,Insulin,NON-URGENT
+86,86,41,150,70,40.2,30,Pain,"Loss of Consciousness, Fatigue, Nausea/Vomiting",Penetrating Trauma,Hypertension,No known allergies,Metformin,CRITICAL
+56,63,43,135,88,40.6,35,Pain,"Cough, Nausea/Vomiting, Fever",Acute Stress,Heart Disease,Seafood allergy,Metformin,CRITICAL
+80,118,78,87,98,37.5,17,Alert,Dizziness,Penetrating Trauma,Seizures,Ibuprofen allergy,No current medications,NON-URGENT
+77,85,52,169,87,40.2,44,Pain,"Nausea/Vomiting, Cough, Confusion/Disorientation",Blunt Force Trauma,Kidney Disease,Ibuprofen allergy,Metformin,CRITICAL
+32,91,64,124,90,39.4,29,Alert,"Dizziness, Fatigue",PTSD,Hypertension,No known allergies,Amlodipine,URGENT
+27,63,52,132,70,39.7,37,Pain,"Confusion/Disorientation, Abdominal Pain, Rash",Penetrating Trauma,Liver Disease,Ibuprofen allergy,Metformin,CRITICAL
+82,96,67,128,94,39.4,22,Alert,"Loss of Consciousness, Fever",PTSD,Kidney Disease,Seafood allergy,Metformin,URGENT
+36,90,69,126,94,38.5,28,Alert,"Rash, Chest Pain",Blunt Force Trauma,Diabetes,Penicillin allergy,No current medications,URGENT
+67,61,47,168,71,40.0,32,Unresponsive,"Chest Pain, Confusion/Disorientation, Fatigue",Penetrating Trauma,COPD,Ibuprofen allergy,Metformin,CRITICAL
+45,62,40,134,79,39.7,38,Pain,"Chest Pain, Shortness of Breath, Severe Headache",PTSD,Heart Disease,Seafood allergy,Metformin,CRITICAL
+23,93,62,119,94,38.6,21,Alert,"Fatigue, Fever",Burns,Diabetes,No known allergies,Insulin,URGENT
+39,120,77,66,98,36.6,19,Alert,Fatigue,Burns,Cancer,Sulfa drugs,Metformin,NON-URGENT
+77,99,67,119,94,38.5,24,Alert,"Dizziness, Cough",PTSD,Diabetes,No known allergies,Amlodipine,URGENT
+19,83,44,133,85,39.1,36,Pain,"Abdominal Pain, Severe Headache, Chest Pain",Penetrating Trauma,Diabetes,Ibuprofen allergy,No current medications,CRITICAL
+49,92,69,101,92,39.3,22,Alert,"Chest Pain, Cough",Burns,Hypertension,Seafood allergy,Salbutamol inhaler,URGENT
+25,90,69,124,90,38.3,28,Alert,"Chest Pain, Loss of Consciousness",Burns,Hypertension,Ibuprofen allergy,Salbutamol inhaler,URGENT
+52,126,71,97,98,36.9,17,Alert,Chest Pain,Penetrating Trauma,Seizures,Sulfa drugs,Metformin,NON-URGENT
+71,96,69,112,90,38.6,22,Alert,"Fatigue, Fever",Burns,Hypertension,Seafood allergy,Insulin,URGENT
+87,93,67,123,93,38.4,25,Alert,"Cough, Rash",Burns,Cancer,Seafood allergy,Metformin,URGENT
+41,130,89,83,95,37.5,17,Alert,Fatigue,Blunt Force Trauma,Diabetes,Ibuprofen allergy,Metformin,NON-URGENT
+60,61,49,131,86,40.7,38,Pain,"Dizziness, Severe Headache, Chest Pain",Burns,COPD,Penicillin allergy,Amlodipine,CRITICAL
+86,63,40,159,74,39.8,39,Unresponsive,"Cough, Confusion/Disorientation, Loss of Consciousness",Acute Stress,Asthma,Ibuprofen allergy,Insulin,CRITICAL
+76,120,82,93,98,37.5,13,Alert,Severe Headache,Penetrating Trauma,Liver Disease,No known allergies,Insulin,NON-URGENT
+58,93,60,113,94,38.5,23,Alert,"Rash, Fatigue",Burns,Heart Disease,Seafood allergy,Amlodipine,URGENT
+38,138,70,76,95,36.7,16,Alert,Abdominal Pain,Burns,Cancer,Ibuprofen allergy,Salbutamol inhaler,NON-URGENT
+83,73,55,143,81,40.8,44,Unresponsive,"Loss of Consciousness, Abdominal Pain, Nausea/Vomiting",Blunt Force Trauma,Heart Disease,Ibuprofen allergy,Metformin,CRITICAL
+38,123,81,70,95,37.2,12,Alert,Chest Pain,Penetrating Trauma,Seizures,Ibuprofen allergy,No current medications,NON-URGENT
+56,79,42,166,88,40.4,38,Unresponsive,"Chest Pain, Cough, Fatigue",PTSD,Hypertension,Penicillin allergy,No current medications,CRITICAL
+50,130,72,89,99,37.0,16,Alert,Chest Pain,Burns,Cancer,No known allergies,Metformin,NON-URGENT
+64,126,83,82,99,37.3,12,Alert,Chest Pain,Penetrating Trauma,Asthma,Seafood allergy,Salbutamol inhaler,NON-URGENT
+47,82,44,141,86,40.4,36,Unresponsive,"Dizziness, Fever, Fatigue",PTSD,Cancer,Penicillin allergy,Insulin,CRITICAL
+37,111,86,73,95,37.5,12,Alert,Nausea/Vomiting,Penetrating Trauma,Kidney Disease,Penicillin allergy,Metformin,NON-URGENT
+77,93,61,122,92,39.2,26,Alert,"Fatigue, Cough",Burns,Stroke History,Seafood allergy,No current medications,URGENT
+64,94,64,100,93,38.2,27,Alert,"Nausea/Vomiting, Chest Pain",Burns,Asthma,No known allergies,Metformin,URGENT
+38,129,89,80,98,36.7,17,Alert,Rash,Burns,Hypertension,No known allergies,Salbutamol inhaler,NON-URGENT
+58,118,74,70,98,37.0,19,Alert,Confusion/Disorientation,PTSD,Heart Disease,Seafood allergy,Salbutamol inhaler,NON-URGENT
+37,71,44,135,73,39.9,30,Unresponsive,"Confusion/Disorientation, Nausea/Vomiting, Rash",PTSD,Seizures,Sulfa drugs,Salbutamol inhaler,CRITICAL
+26,82,51,149,74,39.7,43,Pain,"Dizziness, Cough, Abdominal Pain",Burns,Liver Disease,Ibuprofen allergy,Salbutamol inhaler,CRITICAL
+38,66,59,158,84,40.5,42,Pain,"Chest Pain, Nausea/Vomiting, Abdominal Pain",Penetrating Trauma,Asthma,Penicillin allergy,No current medications,CRITICAL
+42,94,65,106,92,39.4,22,Alert,"Fatigue, Confusion/Disorientation",Burns,Asthma,No known allergies,Insulin,URGENT
+18,84,56,142,70,39.9,32,Unresponsive,"Confusion/Disorientation, Cough, Nausea/Vomiting",Burns,COPD,Sulfa drugs,Metformin,CRITICAL
+47,61,59,167,70,40.6,41,Unresponsive,"Rash, Confusion/Disorientation, Loss of Consciousness",Acute Stress,Asthma,Ibuprofen allergy,Salbutamol inhaler,CRITICAL
+22,94,68,115,93,39.5,29,Alert,"Chest Pain, Fever",Acute Stress,Heart Disease,Ibuprofen allergy,Amlodipine,URGENT
+58,110,76,87,99,37.3,15,Alert,Fever,Burns,Cancer,Ibuprofen allergy,No current medications,NON-URGENT
+51,101,71,85,99,37.2,18,Alert,Chest Pain,Burns,Hypertension,Sulfa drugs,No current medications,NON-URGENT
+25,84,52,136,73,40.6,30,Pain,"Abdominal Pain, Severe Headache, Loss of Consciousness",Blunt Force Trauma,Liver Disease,Sulfa drugs,Amlodipine,CRITICAL
+67,90,65,116,91,38.7,26,Alert,"Loss of Consciousness, Fever",Acute Stress,Heart Disease,Penicillin allergy,Salbutamol inhaler,URGENT
+72,95,68,112,91,38.8,22,Alert,"Loss of Consciousness, Fever",PTSD,Hypertension,Penicillin allergy,Salbutamol inhaler,URGENT
+19,99,68,113,94,38.9,29,Alert,"Confusion/Disorientation, Chest Pain",PTSD,Heart Disease,Ibuprofen allergy,Salbutamol inhaler,URGENT
+55,74,44,150,83,40.4,32,Pain,"Nausea/Vomiting, Cough, Shortness of Breath",PTSD,Hypertension,Ibuprofen allergy,Metformin,CRITICAL
+53,89,48,132,88,39.0,34,Pain,"Cough, Nausea/Vomiting, Fatigue",PTSD,COPD,Ibuprofen allergy,Salbutamol inhaler,CRITICAL
+50,86,56,153,76,39.3,34,Unresponsive,"Loss of Consciousness, Shortness of Breath, Cough",PTSD,Seizures,No known allergies,Metformin,CRITICAL
+63,81,45,130,74,39.9,39,Unresponsive,"Rash, Confusion/Disorientation, Nausea/Vomiting",Blunt Force Trauma,Cancer,Ibuprofen allergy,Amlodipine,CRITICAL
+27,125,81,66,96,37.4,12,Alert,Rash,Penetrating Trauma,Diabetes,No known allergies,Metformin,NON-URGENT
+25,127,83,83,98,36.6,18,Alert,Shortness of Breath,Penetrating Trauma,Hypertension,No known allergies,Amlodipine,NON-URGENT
+52,90,68,116,91,39.0,28,Alert,"Confusion/Disorientation, Loss of Consciousness",Penetrating Trauma,Seizures,No known allergies,Metformin,URGENT
+29,100,77,78,98,37.4,16,Alert,Confusion/Disorientation,Blunt Force Trauma,Heart Disease,Ibuprofen allergy,Salbutamol inhaler,NON-URGENT
+25,126,87,97,95,37.1,18,Alert,Dizziness,Acute Stress,Heart Disease,Ibuprofen allergy,Insulin,NON-URGENT
+21,74,42,143,86,39.5,37,Unresponsive,"Severe Headache, Fever, Loss of Consciousness",Burns,Asthma,Penicillin allergy,No current medications,CRITICAL
+71,130,85,91,99,36.5,14,Alert,Loss of Consciousness,Blunt Force Trauma,Stroke History,Ibuprofen allergy,Insulin,NON-URGENT
+82,104,77,93,98,37.1,17,Alert,Cough,Burns,Kidney Disease,Penicillin allergy,Insulin,NON-URGENT
+49,78,40,157,84,40.4,32,Pain,"Cough, Fatigue, Abdominal Pain",Blunt Force Trauma,Seizures,Seafood allergy,Amlodipine,CRITICAL
+88,79,43,148,72,40.6,33,Pain,"Shortness of Breath, Abdominal Pain, Severe Headache",PTSD,Liver Disease,Ibuprofen allergy,Insulin,CRITICAL
+20,99,62,117,91,39.0,28,Alert,"Loss of Consciousness, Fever",PTSD,Heart Disease,Penicillin allergy,Salbutamol inhaler,URGENT
+81,116,87,67,95,36.8,15,Alert,Fever,Burns,Hypertension,Penicillin allergy,Metformin,NON-URGENT
+78,110,70,97,97,37.3,19,Alert,Fever,Blunt Force Trauma,Stroke History,Ibuprofen allergy,No current medications,NON-URGENT
+78,119,74,62,98,36.6,16,Alert,Loss of Consciousness,Blunt Force Trauma,Asthma,Sulfa drugs,Metformin,NON-URGENT
+62,130,79,84,99,36.8,12,Alert,Fever,PTSD,Liver Disease,Ibuprofen allergy,Salbutamol inhaler,NON-URGENT
+83,91,63,101,94,38.8,27,Alert,"Fever, Shortness of Breath",PTSD,Stroke History,No known allergies,Amlodipine,URGENT
+45,63,52,161,76,39.6,35,Pain,"Severe Headache, Loss of Consciousness, Cough",Penetrating Trauma,Stroke History,No known allergies,No current medications,CRITICAL
+40,66,48,137,81,39.7,36,Unresponsive,"Dizziness, Rash, Cough",Burns,Stroke History,Seafood allergy,Metformin,CRITICAL
+89,103,76,94,95,36.6,16,Alert,Dizziness,PTSD,COPD,No known allergies,Metformin,NON-URGENT
+63,138,82,70,97,37.0,18,Alert,Dizziness,PTSD,Stroke History,Penicillin allergy,Metformin,NON-URGENT
+71,88,40,132,87,40.1,44,Unresponsive,"Severe Headache, Cough, Fatigue",Acute Stress,Liver Disease,Penicillin allergy,Metformin,CRITICAL
+43,98,61,124,93,38.3,29,Alert,"Fatigue, Shortness of Breath",PTSD,Kidney Disease,Penicillin allergy,Amlodipine,URGENT
+40,134,82,74,96,37.2,17,Alert,Fever,Burns,Asthma,No known allergies,Salbutamol inhaler,NON-URGENT
+36,138,77,87,99,37.0,15,Alert,Abdominal Pain,Blunt Force Trauma,Cancer,Sulfa drugs,Amlodipine,NON-URGENT
+68,66,45,137,78,40.0,30,Pain,"Rash, Abdominal Pain, Chest Pain",Blunt Force Trauma,Hypertension,Sulfa drugs,Metformin,CRITICAL
+21,94,67,125,93,38.9,28,Alert,"Severe Headache, Dizziness",Penetrating Trauma,Stroke History,Seafood allergy,No current medications,URGENT
+28,70,56,167,74,40.3,35,Pain,"Abdominal Pain, Confusion/Disorientation, Fatigue",Penetrating Trauma,Cancer,Ibuprofen allergy,Insulin,CRITICAL
+51,94,63,122,94,38.7,24,Alert,"Severe Headache, Cough",Burns,Stroke History,Seafood allergy,Amlodipine,URGENT
+62,99,61,121,93,38.4,29,Alert,"Shortness of Breath, Confusion/Disorientation",Acute Stress,Cancer,Seafood allergy,Metformin,URGENT
+42,67,59,164,85,39.2,32,Pain,"Rash, Shortness of Breath, Dizziness",Acute Stress,Seizures,Seafood allergy,Amlodipine,CRITICAL
+87,104,89,69,96,36.7,14,Alert,Shortness of Breath,PTSD,Stroke History,Penicillin allergy,Salbutamol inhaler,NON-URGENT
+43,92,62,119,92,39.3,22,Alert,"Severe Headache, Rash",Blunt Force Trauma,Liver Disease,Sulfa drugs,Metformin,URGENT
+81,62,41,153,81,40.9,31,Pain,"Fatigue, Abdominal Pain, Confusion/Disorientation",Penetrating Trauma,Liver Disease,Ibuprofen allergy,No current medications,CRITICAL
+48,96,69,109,92,38.3,27,Alert,"Fever, Loss of Consciousness",Blunt Force Trauma,Seizures,No known allergies,Metformin,URGENT
+56,72,57,157,77,39.2,38,Unresponsive,"Confusion/Disorientation, Abdominal Pain, Shortness of Breath",Penetrating Trauma,Seizures,Penicillin allergy,Amlodipine,CRITICAL
+18,124,74,67,96,37.1,19,Alert,Fever,PTSD,Hypertension,Penicillin allergy,Insulin,NON-URGENT
+41,91,64,111,92,39.4,26,Alert,"Dizziness, Shortness of Breath",PTSD,Kidney Disease,No known allergies,Amlodipine,URGENT
+46,62,46,137,79,39.3,44,Unresponsive,"Loss of Consciousness, Nausea/Vomiting, Cough",Blunt Force Trauma,COPD,Ibuprofen allergy,Amlodipine,CRITICAL
+70,99,66,125,94,38.3,25,Alert,"Confusion/Disorientation, Chest Pain",Acute Stress,Heart Disease,Sulfa drugs,No current medications,URGENT
+22,81,50,166,70,40.7,41,Pain,"Loss of Consciousness, Abdominal Pain, Dizziness",Burns,Kidney Disease,Penicillin allergy,Amlodipine,CRITICAL
+62,108,78,97,97,37.2,17,Alert,Shortness of Breath,PTSD,COPD,Seafood allergy,Amlodipine,NON-URGENT
+19,94,65,112,90,38.4,28,Alert,"Chest Pain, Nausea/Vomiting",Blunt Force Trauma,Asthma,Sulfa drugs,Metformin,URGENT
+69,90,63,103,90,38.3,24,Alert,"Cough, Severe Headache",Acute Stress,Stroke History,Ibuprofen allergy,Insulin,URGENT
+30,120,83,64,96,37.0,17,Alert,Abdominal Pain,Blunt Force Trauma,Liver Disease,Sulfa drugs,Amlodipine,NON-URGENT
+77,91,64,112,93,38.6,21,Alert,"Fever, Loss of Consciousness",Acute Stress,Cancer,Ibuprofen allergy,Amlodipine,URGENT
+41,98,66,110,90,38.1,28,Alert,"Abdominal Pain, Confusion/Disorientation",Burns,Stroke History,Seafood allergy,Amlodipine,URGENT
+54,95,63,127,90,38.9,25,Alert,"Confusion/Disorientation, Cough",Acute Stress,Kidney Disease,No known allergies,Metformin,URGENT
+43,88,58,164,86,40.3,42,Unresponsive,"Cough, Rash, Fatigue",Acute Stress,Liver Disease,Ibuprofen allergy,Insulin,CRITICAL
+77,103,71,89,96,37.1,15,Alert,Confusion/Disorientation,PTSD,Stroke History,Seafood allergy,Insulin,NON-URGENT
+71,119,79,83,97,36.6,17,Alert,Confusion/Disorientation,Blunt Force Trauma,COPD,No known allergies,Amlodipine,NON-URGENT
+66,107,80,79,98,36.8,18,Alert,Rash,Penetrating Trauma,Asthma,No known allergies,Metformin,NON-URGENT
+75,120,72,93,95,37.2,13,Alert,Abdominal Pain,Burns,Kidney Disease,Penicillin allergy,Insulin,NON-URGENT
+59,98,60,110,93,39.2,24,Alert,"Confusion/Disorientation, Fever",PTSD,Kidney Disease,Sulfa drugs,Amlodipine,URGENT
+86,111,72,70,96,37.1,16,Alert,Loss of Consciousness,Blunt Force Trauma,Diabetes,Ibuprofen allergy,Insulin,NON-URGENT
+76,87,40,141,81,39.0,40,Unresponsive,"Chest Pain, Severe Headache, Dizziness",Burns,Kidney Disease,Sulfa drugs,Insulin,CRITICAL
+27,98,68,124,91,38.7,22,Alert,"Loss of Consciousness, Abdominal Pain",Burns,COPD,No known allergies,Metformin,URGENT
+20,70,46,162,70,39.5,43,Unresponsive,"Shortness of Breath, Abdominal Pain, Loss of Consciousness",Burns,Hypertension,Penicillin allergy,No current medications,CRITICAL
+40,82,55,147,76,40.3,30,Unresponsive,"Confusion/Disorientation, Cough, Shortness of Breath",Burns,Hypertension,Seafood allergy,Insulin,CRITICAL
+20,99,66,116,92,38.8,22,Alert,"Fever, Shortness of Breath",PTSD,Diabetes,Ibuprofen allergy,Insulin,URGENT
+50,127,84,70,95,37.4,16,Alert,Chest Pain,Acute Stress,Stroke History,Sulfa drugs,No current medications,NON-URGENT
+41,99,67,125,90,39.3,28,Alert,"Rash, Severe Headache",Acute Stress,Heart Disease,Seafood allergy,Amlodipine,URGENT
+53,96,67,116,91,38.3,28,Alert,"Confusion/Disorientation, Abdominal Pain",Acute Stress,Kidney Disease,No known allergies,Metformin,URGENT
+85,90,60,102,94,38.5,22,Alert,"Shortness of Breath, Dizziness",Penetrating Trauma,Hypertension,Ibuprofen allergy,No current medications,URGENT
+52,94,62,127,94,38.7,21,Alert,"Severe Headache, Loss of Consciousness",Burns,Heart Disease,Seafood allergy,Insulin,URGENT
+67,133,74,94,99,36.8,12,Alert,Fatigue,Blunt Force Trauma,Asthma,No known allergies,Salbutamol inhaler,NON-URGENT
+80,88,56,160,72,41.0,33,Pain,"Loss of Consciousness, Dizziness, Nausea/Vomiting",Blunt Force Trauma,Diabetes,No known allergies,Insulin,CRITICAL
+68,87,41,167,87,40.2,43,Pain,"Severe Headache, Confusion/Disorientation, Rash",Blunt Force Trauma,COPD,Sulfa drugs,Metformin,CRITICAL
+64,61,56,143,82,39.6,39,Unresponsive,"Nausea/Vomiting, Fatigue, Loss of Consciousness",PTSD,Cancer,Penicillin allergy,No current medications,CRITICAL
+54,70,51,165,85,40.4,37,Pain,"Abdominal Pain, Loss of Consciousness, Dizziness",Burns,Stroke History,Penicillin allergy,Salbutamol inhaler,CRITICAL
+57,139,84,81,98,37.4,14,Alert,Fever,Acute Stress,Seizures,No known allergies,Insulin,NON-URGENT
+50,132,87,63,96,36.6,17,Alert,Nausea/Vomiting,Blunt Force Trauma,Asthma,Penicillin allergy,Salbutamol inhaler,NON-URGENT
+20,125,75,82,95,36.8,14,Alert,Nausea/Vomiting,Penetrating Trauma,Heart Disease,No known allergies,Insulin,NON-URGENT
+20,119,75,71,96,36.8,14,Alert,Confusion/Disorientation,PTSD,Liver Disease,Sulfa drugs,Amlodipine,NON-URGENT
+24,132,76,71,97,37.2,16,Alert,Cough,Penetrating Trauma,COPD,Sulfa drugs,Amlodipine,NON-URGENT
+69,111,75,76,97,37.0,19,Alert,Severe Headache,Burns,COPD,Seafood allergy,Insulin,NON-URGENT
+56,90,63,125,90,38.8,27,Alert,"Fatigue, Severe Headache",Penetrating Trauma,COPD,Sulfa drugs,Amlodipine,URGENT
+18,73,50,138,71,39.4,32,Unresponsive,"Rash, Dizziness, Shortness of Breath",Acute Stress,Kidney Disease,Ibuprofen allergy,Amlodipine,CRITICAL
+47,67,47,140,78,40.5,41,Unresponsive,"Fatigue, Chest Pain, Rash",Penetrating Trauma,Hypertension,No known allergies,Insulin,CRITICAL
+25,63,40,133,70,40.0,33,Unresponsive,"Cough, Fever, Shortness of Breath",PTSD,Diabetes,Seafood allergy,No current medications,CRITICAL
+36,136,85,96,98,37.3,17,Alert,Abdominal Pain,Penetrating Trauma,COPD,Ibuprofen allergy,Metformin,NON-URGENT
+82,108,73,94,95,36.6,19,Alert,Abdominal Pain,PTSD,Stroke History,No known allergies,Metformin,NON-URGENT
+62,94,63,109,93,39.4,26,Alert,"Shortness of Breath, Severe Headache",PTSD,Hypertension,No known allergies,Amlodipine,URGENT
+74,96,63,103,92,38.6,26,Alert,"Abdominal Pain, Shortness of Breath",Burns,Heart Disease,Sulfa drugs,Insulin,URGENT
+76,96,61,129,93,39.3,22,Alert,"Abdominal Pain, Nausea/Vomiting",Penetrating Trauma,Asthma,No known allergies,Amlodipine,URGENT
+78,84,42,161,72,40.0,31,Pain,"Nausea/Vomiting, Loss of Consciousness, Rash",PTSD,Asthma,Penicillin allergy,No current medications,CRITICAL
+32,95,64,121,93,38.3,29,Alert,"Rash, Fatigue",Acute Stress,Hypertension,Sulfa drugs,No current medications,URGENT
+86,66,53,160,88,40.0,34,Unresponsive,"Abdominal Pain, Nausea/Vomiting, Dizziness",Blunt Force Trauma,Cancer,Ibuprofen allergy,Amlodipine,CRITICAL
+47,108,88,73,99,37.0,19,Alert,Loss of Consciousness,Burns,Kidney Disease,Ibuprofen allergy,Salbutamol inhaler,NON-URGENT
+53,68,50,152,70,39.2,34,Unresponsive,"Loss of Consciousness, Fever, Shortness of Breath",PTSD,Asthma,Penicillin allergy,No current medications,CRITICAL
+24,92,64,108,93,38.5,23,Alert,"Loss of Consciousness, Rash",Penetrating Trauma,Seizures,Penicillin allergy,No current medications,URGENT
+70,116,77,87,96,37.4,17,Alert,Rash,PTSD,Liver Disease,Sulfa drugs,Salbutamol inhaler,NON-URGENT
+37,93,61,113,91,38.2,25,Alert,"Fatigue, Nausea/Vomiting",Blunt Force Trauma,Kidney Disease,Penicillin allergy,Amlodipine,URGENT
+78,90,68,123,93,38.3,25,Alert,"Abdominal Pain, Fever",Blunt Force Trauma,Heart Disease,Seafood allergy,Metformin,URGENT
+69,130,78,85,95,37.4,15,Alert,Shortness of Breath,Blunt Force Trauma,Seizures,No known allergies,No current medications,NON-URGENT
+73,93,61,114,93,39.0,23,Alert,"Confusion/Disorientation, Fatigue",Burns,Diabetes,Seafood allergy,Insulin,URGENT
+21,91,63,129,92,38.7,24,Alert,"Fatigue, Dizziness",Burns,Hypertension,Sulfa drugs,Amlodipine,URGENT
+66,117,81,90,96,36.6,13,Alert,Fever,Penetrating Trauma,Cancer,Seafood allergy,Salbutamol inhaler,NON-URGENT
+62,116,78,71,97,36.9,18,Alert,Confusion/Disorientation,Acute Stress,Hypertension,No known allergies,Metformin,NON-URGENT
+79,92,66,113,93,38.1,21,Alert,"Rash, Dizziness",Burns,Liver Disease,Penicillin allergy,Salbutamol inhaler,URGENT
+73,82,49,146,74,40.6,39,Unresponsive,"Nausea/Vomiting, Rash, Dizziness",Acute Stress,COPD,Seafood allergy,Metformin,CRITICAL
+39,66,42,146,70,40.1,40,Pain,"Shortness of Breath, Fatigue, Abdominal Pain",Burns,Stroke History,Sulfa drugs,Amlodipine,CRITICAL
+85,92,65,112,94,38.8,29,Alert,"Cough, Loss of Consciousness",Burns,COPD,Seafood allergy,Metformin,URGENT
+22,92,66,126,93,38.7,27,Alert,"Chest Pain, Cough",PTSD,Kidney Disease,Sulfa drugs,Salbutamol inhaler,URGENT
+80,94,68,125,93,38.2,26,Alert,"Confusion/Disorientation, Severe Headache",Acute Stress,Cancer,Ibuprofen allergy,No current medications,URGENT
+44,133,80,84,96,37.2,17,Alert,Nausea/Vomiting,Penetrating Trauma,Liver Disease,Ibuprofen allergy,Amlodipine,NON-URGENT
+83,126,72,92,98,37.2,13,Alert,Confusion/Disorientation,PTSD,Asthma,Sulfa drugs,No current medications,NON-URGENT
+32,103,87,92,97,36.8,18,Alert,Severe Headache,PTSD,Stroke History,Seafood allergy,Insulin,NON-URGENT
+65,119,88,78,98,37.5,12,Alert,Dizziness,Blunt Force Trauma,Liver Disease,Sulfa drugs,Insulin,NON-URGENT
+65,68,51,130,70,39.9,43,Pain,"Nausea/Vomiting, Chest Pain, Dizziness",Acute Stress,Diabetes,Seafood allergy,Insulin,CRITICAL
+76,99,60,122,92,38.7,25,Alert,"Loss of Consciousness, Nausea/Vomiting",PTSD,COPD,Seafood allergy,Salbutamol inhaler,URGENT
+64,63,40,137,86,40.2,33,Pain,"Loss of Consciousness, Nausea/Vomiting, Rash",Penetrating Trauma,Diabetes,Ibuprofen allergy,No current medications,CRITICAL
+62,97,65,107,90,38.9,27,Alert,"Dizziness, Confusion/Disorientation",Penetrating Trauma,Kidney Disease,No known allergies,Metformin,URGENT
+62,78,47,130,86,40.9,38,Pain,"Rash, Severe Headache, Abdominal Pain",PTSD,Heart Disease,Penicillin allergy,No current medications,CRITICAL
+31,118,83,79,95,36.5,19,Alert,Nausea/Vomiting,Acute Stress,Stroke History,Seafood allergy,Salbutamol inhaler,NON-URGENT
+61,97,69,124,92,39.2,25,Alert,"Fever, Severe Headache",Burns,Kidney Disease,No known allergies,No current medications,URGENT
+68,104,74,72,96,36.7,16,Alert,Rash,Penetrating Trauma,Stroke History,Ibuprofen allergy,Insulin,NON-URGENT
+35,73,58,136,72,40.8,43,Unresponsive,"Dizziness, Fever, Loss of Consciousness",Penetrating Trauma,Hypertension,No known allergies,Salbutamol inhaler,CRITICAL
+77,101,77,76,96,37.3,19,Alert,Rash,Burns,Liver Disease,Ibuprofen allergy,Metformin,NON-URGENT
+34,121,86,95,96,36.5,14,Alert,Loss of Consciousness,Burns,Heart Disease,Penicillin allergy,Insulin,NON-URGENT
+52,89,44,164,81,40.3,40,Pain,"Loss of Consciousness, Fatigue, Nausea/Vomiting",Blunt Force Trauma,Kidney Disease,No known allergies,Salbutamol inhaler,CRITICAL
+22,94,61,123,93,38.6,28,Alert,"Rash, Confusion/Disorientation",PTSD,Stroke History,Ibuprofen allergy,No current medications,URGENT
+21,110,85,90,97,37.5,15,Alert,Cough,Penetrating Trauma,COPD,Ibuprofen allergy,No current medications,NON-URGENT
+21,130,73,64,97,37.0,16,Alert,Shortness of Breath,PTSD,Heart Disease,Ibuprofen allergy,No current medications,NON-URGENT
+52,135,75,85,98,36.5,18,Alert,Dizziness,Blunt Force Trauma,COPD,Sulfa drugs,No current medications,NON-URGENT
+43,84,54,159,80,40.8,42,Pain,"Dizziness, Fever, Rash",Blunt Force Trauma,COPD,Penicillin allergy,Insulin,CRITICAL
+49,78,52,142,73,39.5,30,Unresponsive,"Abdominal Pain, Fever, Severe Headache",Blunt Force Trauma,COPD,Seafood allergy,Insulin,CRITICAL
+31,83,53,145,73,40.9,35,Unresponsive,"Loss of Consciousness, Chest Pain, Confusion/Disorientation",PTSD,Cancer,Ibuprofen allergy,Metformin,CRITICAL
+52,109,79,80,98,37.3,19,Alert,Cough,Blunt Force Trauma,COPD,Ibuprofen allergy,Salbutamol inhaler,NON-URGENT
+45,85,45,164,88,39.5,38,Unresponsive,"Nausea/Vomiting, Loss of Consciousness, Dizziness",Blunt Force Trauma,Stroke History,Ibuprofen allergy,Metformin,CRITICAL
+51,91,69,127,94,39.2,27,Alert,"Fatigue, Nausea/Vomiting",Blunt Force Trauma,COPD,Seafood allergy,No current medications,URGENT
+39,96,62,111,91,38.0,23,Alert,"Dizziness, Chest Pain",Burns,Seizures,Sulfa drugs,No current medications,URGENT
+28,90,64,119,94,38.6,24,Alert,"Severe Headache, Shortness of Breath",Acute Stress,Seizures,Sulfa drugs,Insulin,URGENT
+54,134,87,81,95,37.3,14,Alert,Nausea/Vomiting,PTSD,Asthma,Seafood allergy,No current medications,NON-URGENT
+77,111,89,83,99,37.0,15,Alert,Nausea/Vomiting,Penetrating Trauma,Hypertension,No known allergies,Insulin,NON-URGENT
+82,87,40,152,87,40.7,37,Unresponsive,"Chest Pain, Severe Headache, Nausea/Vomiting",Penetrating Trauma,Diabetes,Ibuprofen allergy,No current medications,CRITICAL
+82,64,49,131,82,40.4,33,Unresponsive,"Confusion/Disorientation, Cough, Dizziness",Penetrating Trauma,Liver Disease,Ibuprofen allergy,Metformin,CRITICAL
+33,70,57,152,79,39.5,41,Unresponsive,"Dizziness, Fatigue, Cough",Penetrating Trauma,Heart Disease,No known allergies,Insulin,CRITICAL
+87,113,87,68,95,36.7,14,Alert,Nausea/Vomiting,Acute Stress,Heart Disease,Sulfa drugs,No current medications,NON-URGENT
+33,112,82,91,96,36.5,14,Alert,Abdominal Pain,Penetrating Trauma,Kidney Disease,Seafood allergy,Metformin,NON-URGENT
+54,97,63,115,91,38.4,22,Alert,"Confusion/Disorientation, Cough",Penetrating Trauma,Heart Disease,Penicillin allergy,Salbutamol inhaler,URGENT
+65,93,60,100,92,39.4,25,Alert,"Fever, Loss of Consciousness",Penetrating Trauma,COPD,Penicillin allergy,Metformin,URGENT
+89,98,65,121,94,38.4,28,Alert,"Chest Pain, Loss of Consciousness",Burns,Cancer,Seafood allergy,Metformin,URGENT
+79,61,45,133,87,40.6,31,Pain,"Fatigue, Abdominal Pain, Severe Headache",PTSD,Cancer,No known allergies,No current medications,CRITICAL
+44,90,64,124,91,39.1,25,Alert,"Nausea/Vomiting, Fever",Acute Stress,Hypertension,Seafood allergy,Insulin,URGENT
+21,135,72,61,95,37.2,17,Alert,Fatigue,Acute Stress,Liver Disease,Penicillin allergy,Amlodipine,NON-URGENT
+38,135,80,79,96,37.4,12,Alert,Shortness of Breath,Penetrating Trauma,Stroke History,No known allergies,Metformin,NON-URGENT
+75,119,86,66,98,37.0,14,Alert,Severe Headache,Acute Stress,Cancer,No known allergies,Salbutamol inhaler,NON-URGENT
+67,132,79,94,98,37.0,14,Alert,Nausea/Vomiting,Blunt Force Trauma,COPD,Seafood allergy,No current medications,NON-URGENT
+68,79,47,136,70,39.6,43,Unresponsive,"Chest Pain, Dizziness, Nausea/Vomiting",Blunt Force Trauma,Asthma,Ibuprofen allergy,Metformin,CRITICAL
+52,114,79,96,96,36.6,13,Alert,Shortness of Breath,Acute Stress,Kidney Disease,Penicillin allergy,No current medications,NON-URGENT
+19,92,67,115,91,38.9,22,Alert,"Severe Headache, Confusion/Disorientation",Acute Stress,Liver Disease,Penicillin allergy,Metformin,URGENT
+45,85,43,155,77,39.7,31,Unresponsive,"Fever, Severe Headache, Cough",Burns,Asthma,No known allergies,Amlodipine,CRITICAL
+64,66,43,135,82,39.4,43,Unresponsive,"Loss of Consciousness, Fatigue, Dizziness",Burns,Stroke History,Penicillin allergy,Metformin,CRITICAL
+27,90,67,108,90,39.0,21,Alert,"Nausea/Vomiting, Abdominal Pain",Burns,Cancer,Ibuprofen allergy,Amlodipine,URGENT
+77,100,73,65,95,36.7,15,Alert,Shortness of Breath,PTSD,Diabetes,No known allergies,Metformin,NON-URGENT
+45,118,80,72,99,37.0,15,Alert,Nausea/Vomiting,Acute Stress,Asthma,No known allergies,Insulin,NON-URGENT
+39,98,67,101,94,38.6,29,Alert,"Shortness of Breath, Dizziness",Burns,Hypertension,Sulfa drugs,No current medications,URGENT
+85,94,65,103,93,39.0,22,Alert,"Severe Headache, Rash",Burns,Hypertension,Seafood allergy,Salbutamol inhaler,URGENT
+54,93,69,125,94,38.3,27,Alert,"Chest Pain, Rash",Acute Stress,Stroke History,No known allergies,Metformin,URGENT
+78,90,60,123,93,38.7,26,Alert,"Confusion/Disorientation, Dizziness",PTSD,Hypertension,Seafood allergy,Insulin,URGENT
+40,114,74,80,95,36.7,12,Alert,Shortness of Breath,Penetrating Trauma,Liver Disease,Penicillin allergy,Amlodipine,NON-URGENT
+33,86,58,161,86,39.1,43,Pain,"Loss of Consciousness, Confusion/Disorientation, Rash",Blunt Force Trauma,Diabetes,No known allergies,Insulin,CRITICAL
+40,71,40,134,86,39.3,44,Pain,"Rash, Nausea/Vomiting, Cough",PTSD,Cancer,No known allergies,Insulin,CRITICAL
+37,64,48,164,88,40.5,32,Unresponsive,"Fatigue, Confusion/Disorientation, Severe Headache",Acute Stress,Diabetes,Penicillin allergy,Insulin,CRITICAL
+76,76,56,149,85,39.8,42,Unresponsive,"Dizziness, Rash, Chest Pain",PTSD,Seizures,Ibuprofen allergy,Metformin,CRITICAL
+32,117,74,78,98,37.0,12,Alert,Rash,Penetrating Trauma,Diabetes,No known allergies,Metformin,NON-URGENT
+23,73,47,169,88,40.1,35,Unresponsive,"Rash, Loss of Consciousness, Abdominal Pain",Acute Stress,Cancer,Sulfa drugs,Insulin,CRITICAL
+34,87,55,148,73,39.0,30,Pain,"Confusion/Disorientation, Fatigue, Severe Headache",Burns,COPD,Seafood allergy,Insulin,CRITICAL
+55,60,42,142,86,39.2,30,Pain,"Rash, Chest Pain, Fever",PTSD,Stroke History,No known allergies,Metformin,CRITICAL
+64,72,53,164,75,40.9,34,Pain,"Confusion/Disorientation, Dizziness, Cough",Penetrating Trauma,Stroke History,Ibuprofen allergy,Salbutamol inhaler,CRITICAL
+81,104,72,60,98,36.6,19,Alert,Severe Headache,Burns,Cancer,Sulfa drugs,Metformin,NON-URGENT
+52,94,67,108,92,39.0,23,Alert,"Dizziness, Severe Headache",Acute Stress,Hypertension,No known allergies,Metformin,URGENT
+31,62,58,149,87,39.3,30,Pain,"Dizziness, Severe Headache, Fatigue",Acute Stress,COPD,Seafood allergy,Salbutamol inhaler,CRITICAL
+62,86,49,155,88,39.2,32,Pain,"Nausea/Vomiting, Shortness of Breath, Rash",Burns,Diabetes,Seafood allergy,Salbutamol inhaler,CRITICAL
+45,121,73,62,99,36.7,13,Alert,Cough,Penetrating Trauma,Heart Disease,Ibuprofen allergy,No current medications,NON-URGENT
+55,68,57,156,71,39.2,34,Pain,"Fever, Abdominal Pain, Shortness of Breath",Blunt Force Trauma,Diabetes,Sulfa drugs,Insulin,CRITICAL
+58,88,57,147,71,40.4,42,Unresponsive,"Abdominal Pain, Loss of Consciousness, Fever",Burns,Asthma,Ibuprofen allergy,Insulin,CRITICAL
+53,123,75,87,99,37.2,13,Alert,Rash,Acute Stress,Seizures,Ibuprofen allergy,Amlodipine,NON-URGENT
+81,95,69,120,91,39.3,29,Alert,"Abdominal Pain, Nausea/Vomiting",Burns,Stroke History,Sulfa drugs,Amlodipine,URGENT
+50,84,41,139,87,40.1,34,Unresponsive,"Chest Pain, Shortness of Breath, Nausea/Vomiting",PTSD,Asthma,Sulfa drugs,Amlodipine,CRITICAL
+80,135,88,95,95,36.9,13,Alert,Fatigue,Blunt Force Trauma,Kidney Disease,Seafood allergy,Metformin,NON-URGENT
+77,129,75,70,97,37.0,17,Alert,Confusion/Disorientation,Acute Stress,Stroke History,Penicillin allergy,Metformin,NON-URGENT
+33,129,76,94,98,37.3,13,Alert,Nausea/Vomiting,Penetrating Trauma,Liver Disease,Sulfa drugs,Salbutamol inhaler,NON-URGENT
+48,69,44,139,70,39.2,42,Unresponsive,"Rash, Nausea/Vomiting, Loss of Consciousness",PTSD,Diabetes,No known allergies,Metformin,CRITICAL
+25,61,59,157,84,40.4,41,Pain,"Nausea/Vomiting, Shortness of Breath, Abdominal Pain",PTSD,Hypertension,No known allergies,Salbutamol inhaler,CRITICAL
+43,92,61,107,94,39.1,23,Alert,"Chest Pain, Fever",Burns,Stroke History,Sulfa drugs,Salbutamol inhaler,URGENT
+42,132,82,85,98,37.3,19,Alert,Loss of Consciousness,Acute Stress,Kidney Disease,Penicillin allergy,No current medications,NON-URGENT
+68,114,80,76,97,37.4,14,Alert,Nausea/Vomiting,Acute Stress,Cancer,Sulfa drugs,Amlodipine,NON-URGENT
+30,134,76,71,95,37.0,16,Alert,Loss of Consciousness,Acute Stress,Stroke History,Ibuprofen allergy,Insulin,NON-URGENT
+83,97,61,116,92,38.9,24,Alert,"Confusion/Disorientation, Chest Pain",Blunt Force Trauma,Kidney Disease,No known allergies,Insulin,URGENT
+31,95,61,107,90,38.9,26,Alert,"Shortness of Breath, Dizziness",Burns,Heart Disease,No known allergies,Salbutamol inhaler,URGENT
+72,72,50,140,88,40.1,36,Pain,"Fatigue, Shortness of Breath, Severe Headache",PTSD,Diabetes,Ibuprofen allergy,No current medications,CRITICAL
+87,98,62,120,91,39.4,22,Alert,"Fever, Fatigue",Burns,Seizures,Ibuprofen allergy,No current medications,URGENT
+32,116,75,63,98,37.3,14,Alert,Fatigue,Penetrating Trauma,Heart Disease,No known allergies,No current medications,NON-URGENT
+62,89,41,144,80,40.1,32,Pain,"Shortness of Breath, Nausea/Vomiting, Dizziness",Acute Stress,Kidney Disease,No known allergies,Metformin,CRITICAL
+86,84,47,130,85,40.0,44,Unresponsive,"Dizziness, Shortness of Breath, Fever",Burns,Seizures,Penicillin allergy,Amlodipine,CRITICAL
+72,93,66,109,90,38.1,24,Alert,"Nausea/Vomiting, Loss of Consciousness",Acute Stress,Asthma,Ibuprofen allergy,No current medications,URGENT
+22,116,71,65,96,37.0,16,Alert,Shortness of Breath,Blunt Force Trauma,Seizures,Ibuprofen allergy,No current medications,NON-URGENT
+73,75,50,145,77,39.4,33,Unresponsive,"Nausea/Vomiting, Chest Pain, Abdominal Pain",Burns,COPD,Ibuprofen allergy,Metformin,CRITICAL
+40,98,66,123,92,38.7,26,Alert,"Fever, Fatigue",Blunt Force Trauma,Heart Disease,Sulfa drugs,No current medications,URGENT
+32,110,85,81,95,37.3,14,Alert,Abdominal Pain,PTSD,Hypertension,Sulfa drugs,No current medications,NON-URGENT
+66,76,50,151,87,40.3,36,Unresponsive,"Abdominal Pain, Cough, Loss of Consciousness",Burns,Asthma,Penicillin allergy,Amlodipine,CRITICAL
+31,109,79,95,98,37.1,13,Alert,Chest Pain,Blunt Force Trauma,Cancer,No known allergies,Salbutamol inhaler,NON-URGENT
+32,131,76,80,98,37.0,15,Alert,Severe Headache,Burns,Stroke History,Sulfa drugs,No current medications,NON-URGENT
+22,128,74,79,95,36.9,19,Alert,Chest Pain,PTSD,Stroke History,No known allergies,Metformin,NON-URGENT
+26,99,68,101,92,39.1,28,Alert,"Rash, Nausea/Vomiting",Acute Stress,Diabetes,Ibuprofen allergy,Amlodipine,URGENT
+51,128,80,60,97,36.8,14,Alert,Chest Pain,Blunt Force Trauma,Kidney Disease,Sulfa drugs,Insulin,NON-URGENT
+59,85,53,168,78,40.4,39,Unresponsive,"Loss of Consciousness, Fatigue, Rash",Penetrating Trauma,Asthma,No known allergies,Insulin,CRITICAL
+61,94,69,124,93,38.2,25,Alert,"Severe Headache, Rash",Blunt Force Trauma,Hypertension,No known allergies,Salbutamol inhaler,URGENT
+29,74,40,132,85,40.5,40,Unresponsive,"Dizziness, Rash, Nausea/Vomiting",Penetrating Trauma,Kidney Disease,Penicillin allergy,Amlodipine,CRITICAL
+86,116,82,78,96,37.4,13,Alert,Severe Headache,PTSD,Stroke History,Ibuprofen allergy,No current medications,NON-URGENT
+55,60,59,159,76,40.1,42,Pain,"Shortness of Breath, Cough, Fever",Burns,Seizures,Ibuprofen allergy,Amlodipine,CRITICAL
+30,94,63,111,92,39.5,26,Alert,"Shortness of Breath, Loss of Consciousness",Penetrating Trauma,Seizures,Seafood allergy,Metformin,URGENT
+38,126,71,70,99,37.0,17,Alert,Chest Pain,Burns,Liver Disease,Seafood allergy,Salbutamol inhaler,NON-URGENT
+25,69,55,137,75,39.9,41,Unresponsive,"Abdominal Pain, Cough, Rash",PTSD,Seizures,No known allergies,Metformin,CRITICAL
+76,94,66,108,92,39.4,22,Alert,"Chest Pain, Abdominal Pain",Acute Stress,Liver Disease,Penicillin allergy,Metformin,URGENT
+46,93,61,107,92,38.6,24,Alert,"Loss of Consciousness, Confusion/Disorientation",Acute Stress,COPD,Ibuprofen allergy,Insulin,URGENT
+89,94,60,122,94,39.0,26,Alert,"Cough, Rash",PTSD,Cancer,No known allergies,Insulin,URGENT
+40,85,42,169,83,39.2,44,Pain,"Confusion/Disorientation, Severe Headache, Fatigue",Burns,Diabetes,Seafood allergy,No current medications,CRITICAL
+18,99,62,121,91,38.7,29,Alert,"Loss of Consciousness, Fever",Blunt Force Trauma,COPD,No known allergies,Salbutamol inhaler,URGENT
+33,105,84,73,98,36.9,12,Alert,Cough,Penetrating Trauma,Hypertension,Seafood allergy,Salbutamol inhaler,NON-URGENT
+19,69,50,158,82,39.4,43,Unresponsive,"Chest Pain, Fatigue, Abdominal Pain",PTSD,Hypertension,Sulfa drugs,Salbutamol inhaler,CRITICAL
+63,95,69,110,92,38.3,22,Alert,"Shortness of Breath, Abdominal Pain",Penetrating Trauma,Heart Disease,Ibuprofen allergy,Metformin,URGENT
+31,90,69,129,92,39.3,21,Alert,"Fever, Severe Headache",Blunt Force Trauma,Cancer,Penicillin allergy,Metformin,URGENT
+46,69,41,136,73,40.4,31,Unresponsive,"Cough, Nausea/Vomiting, Abdominal Pain",Acute Stress,COPD,Ibuprofen allergy,Insulin,CRITICAL
+76,104,89,70,98,37.3,12,Alert,Confusion/Disorientation,PTSD,Cancer,Sulfa drugs,Metformin,NON-URGENT
