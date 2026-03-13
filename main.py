@@ -39,6 +39,9 @@ conf = ConnectionConfig(
 # ---------------- APP INIT ----------------
 app = FastAPI()
 
+app.mount("/uploads", StaticFiles(directory="uploads"), name="uploads")
+
+
 # ✅ Add CORS Middleware
 app.add_middleware(
     CORSMiddleware,
@@ -287,67 +290,76 @@ def upload_photo(user_id: int, file: UploadFile = File(...), db: Session = Depen
 # ---------------- ADD PATIENT ----------------
 @app.post("/patients/add")
 def add_patient(data: PatientCreate, admin_id: int, db: Session = Depends(get_db)):
+    print(f"DEBUG: add_patient check. admin_id={admin_id}")
+    print(f"DEBUG: payload data={data.dict()}")
 
-    if db.query(Patient).filter(Patient.email == data.email).first():
-        raise HTTPException(status_code=400, detail="Patient email already exists")
+    try:
+        if db.query(Patient).filter(Patient.email == data.email).first():
+            print(f"DEBUG: Email already exists: {data.email}")
+            raise HTTPException(status_code=400, detail="Patient email already exists")
 
-    # 🧠 Run AI Classification
-    ai = classify_case({
-    "age": data.age,   # ✅ ADD THIS
-    "systolic": data.systolic,
-    "diastolic": data.diastolic,
-    "heart_rate": data.heart_rate,
-    "spo2": data.spo2,
-    "temperature": data.temperature,
-    "respiratory_rate": data.respiratory_rate,
-    "symptoms": data.symptoms,
-    "medical_conditions": data.medical_conditions,
-    "trauma_types": data.trauma_types,
-    "avpu": data.avpu
-})
+        # 🧠 Run AI Classification
+        print("DEBUG: Calling classify_case")
+        ai = classify_case({
+            "age": data.age,
+            "systolic": data.systolic,
+            "diastolic": data.diastolic,
+            "heart_rate": data.heart_rate,
+            "spo2": data.spo2,
+            "temperature": data.temperature,
+            "respiratory_rate": data.respiratory_rate,
+            "symptoms": data.symptoms,
+            "medical_conditions": data.medical_conditions,
+            "trauma_types": data.trauma_types,
+            "avpu": data.avpu
+        })
+        print(f"DEBUG: AI Result={ai}")
 
+        # Convert lists to JSON string
+        patient_data = data.dict()
+        patient_data["symptoms"] = json.dumps(patient_data.get("symptoms") or [])
+        patient_data["trauma_types"] = json.dumps(patient_data.get("trauma_types") or [])
+        patient_data["medical_conditions"] = json.dumps(patient_data.get("medical_conditions") or [])
 
-    # Convert lists to JSON string
-    patient_data = data.dict()
+        admin = db.query(User).filter(User.id == admin_id).first()
+        if not admin:
+            print(f"DEBUG: Admin ID {admin_id} not found")
+            raise HTTPException(status_code=404, detail="User not found")
 
-    # Always convert lists properly
-    patient_data["symptoms"] = json.dumps(patient_data.get("symptoms", []))
-    patient_data["trauma_types"] = json.dumps(patient_data.get("trauma_types", []))
-    patient_data["medical_conditions"] = json.dumps(patient_data.get("medical_conditions", []))
-    admin = db.query(User).filter(User.id == admin_id).first()
+        patient = Patient(
+            **patient_data,
+            case_type=ai["case_type"],
+            hospital_id=admin.hospital_id,
+            paramedic_id=admin.id,
+            ai_risk_score=ai["risk_score"],
+            status="WAITING"
+        )
 
-    if not admin:
-        raise HTTPException(status_code=404, detail="User not found")
+        db.add(patient)
+        db.commit()
+        db.refresh(patient)
+        print(f"DEBUG: Patient added with ID {patient.id}")
 
-    patient = Patient(
-        **patient_data,
-        case_type=ai["case_type"],
-        hospital_id=admin.hospital_id,   # ✅ correct
-        paramedic_id=admin.id,           # ✅ correct
-        ai_risk_score=ai["risk_score"],
-        status="WAITING"
-    )
+        if patient.case_type == "CRITICAL":
+            check_admin_escalation(patient.hospital_id, db)
 
-    db.add(patient)
-    db.commit()
-    db.refresh(patient)
-
-
-    if patient.case_type == "CRITICAL":
-        check_admin_escalation(patient.hospital_id, db)
-
-    return {
-    "status": True,
-    "patient_id": patient.id,
-    "case_type": ai["case_type"],
-    "risk_score": ai["risk_score"],   # ✅ ADD THIS
-    "probabilities": ai["probabilities"],
-    "explanation": ai["explanation"]
-}
+        return {
+            "status": True,
+            "patient_id": patient.id,
+            "case_type": ai["case_type"],
+            "risk_score": ai["risk_score"],
+            "probabilities": ai["probabilities"],
+            "explanation": ai["explanation"]
+        }
+    except Exception as e:
+        print(f"DEBUG: add_patient CRASH: {str(e)}")
+        if isinstance(e, HTTPException):
+            raise e
+        raise HTTPException(status_code=500, detail=str(e))
 
 # ---------------- CLASSIFY PATIENT (PRE-SUBMISSION) ----------------
 @app.post("/patients/classify")
-def classify_patient(data: PatientCreate):
+def classify_patient(data: PatientClassifyRequest):
     try:
         ai = classify_case({
             "age": data.age,
@@ -460,6 +472,24 @@ def vitals_history(patient_id: int, db: Session = Depends(get_db)):
         for v in vitals
     ]
 
+# ---------------- GET ACTION LOGS ----------------
+@app.get("/patients/{patient_id}/action-logs")
+def get_action_logs(patient_id: int, db: Session = Depends(get_db)):
+    logs = db.query(PatientActionLog).filter(
+        PatientActionLog.patient_id == patient_id
+    ).order_by(PatientActionLog.created_at.desc()).all()
+
+    return [
+        {
+            "id": log.id,
+            "patient_id": log.patient_id,
+            "doctor_id": log.doctor_id,
+            "action_type": log.action_type,
+            "notes": log.notes,
+            "created_at": log.created_at
+        }
+        for log in logs
+    ]
 
 # ---------------- DASHBOARD ----------------
 
@@ -927,6 +957,7 @@ def get_patient_detail(patient_id: int, db: Session = Depends(get_db)):
         "case_type": patient.case_type,
         "ai_risk_score": patient.ai_risk_score,
         "status": patient.status,
+        "assigned_doctor_id": patient.assigned_doctor_id,
         "paramedic_name": patient.paramedic.name if patient.paramedic else "Unknown",
         "created_at": patient.created_at if hasattr(patient, 'created_at') else None
     }
@@ -1050,6 +1081,17 @@ def accept_case(notification_id: int, doctor_id: int, db: Session = Depends(get_
     # Update notification
     notification.action = "ACCEPTED"
     notification.status = "READ"
+
+    # ✅ ALSO mark any other pending assignment notifications for this patient as READ/ACCEPTED
+    # This prevents the overlay from reappearing if multiple assignments were sent
+    db.query(Notification).filter(
+        Notification.patient_id == patient.id,
+        Notification.type == "CASE_ASSIGNMENT",
+        Notification.action == "PENDING"
+    ).update({
+        "status": "READ",
+        "action": "ACCEPTED"
+    }, synchronize_session=False)
 
     db.commit()
 
@@ -1251,14 +1293,45 @@ def get_pending_assignment(doctor_id: int, db: Session = Depends(get_db)):
     ).order_by(Notification.created_at.desc()).first()
 
     if not notification:
-        return {"assignment": None}
+        # Check if there's ANY notification for this doctor to narrow down filters
+        any_notif = db.query(Notification).filter(Notification.receiver_id == doctor_id).first()
+        return {
+            "assignment": None, 
+            "debug": {
+                "reason": "No PENDING CASE_ASSIGNMENT unread notification found",
+                "has_any_notif": any_notif is not None,
+                "queried_doctor_id": doctor_id
+            }
+        }
 
     patient = db.query(Patient).filter(
-        Patient.id == notification.patient_id
+        Patient.id == notification.patient_id,
+        Patient.status == "WAITING"  # ✅ IMPORTANT: Only show if patient is still waiting
     ).first()
 
     if not patient:
-        return {"assignment": None}
+        # Check if patient exists at all
+        real_patient = db.query(Patient).filter(Patient.id == notification.patient_id).first()
+        if real_patient:
+             # Patient is not WAITING anymore
+             notification.status = "READ"
+             notification.action = "EXPIRED"
+             db.commit()
+             return {
+                "assignment": None,
+                "debug": {
+                    "reason": f"Patient {notification.patient_id} status is {real_patient.status} (expired)",
+                    "notification_id": notification.id
+                }
+            }
+        
+        return {
+            "assignment": None,
+            "debug": {
+                "reason": f"Patient ID {notification.patient_id} not found in DB",
+                "notification_id": notification.id
+            }
+        }
 
     return {
         "notification_id": notification.id,
@@ -1295,6 +1368,17 @@ def reject_case(notification_id: int, doctor_id: int, db: Session = Depends(get_
 
     notification.action = "REJECTED"
     notification.status = "READ"
+
+    # ✅ ALSO mark any other pending assignment notifications for THIS doctor and patient as READ/REJECTED
+    db.query(Notification).filter(
+        Notification.receiver_id == doctor_id,
+        Notification.patient_id == notification.patient_id,
+        Notification.type == "CASE_ASSIGNMENT",
+        Notification.action == "PENDING"
+    ).update({
+        "status": "READ",
+        "action": "REJECTED"
+    }, synchronize_session=False)
 
     db.commit()
 
@@ -1685,11 +1769,19 @@ def admin_dashboard_stats(admin_id: int, db: Session = Depends(get_db)):
         User.role == "paramedic"
     ).count()
 
+    # Active Cases (CRITICAL & WAITING)
+    active_cases = db.query(Patient).filter(
+        Patient.hospital_id == hospital_id,
+        Patient.case_type == "CRITICAL",
+        Patient.status == "WAITING"
+    ).count()
+
     return {
         "total_doctors": total_doctors,
         "available_doctors": available_doctors,
         "consulting_doctors": consulting_doctors,
-        "total_paramedics": total_paramedics
+        "total_paramedics": total_paramedics,
+        "active_cases": active_cases
     }
 
 
@@ -1800,3 +1892,45 @@ def get_patient_timeline(patient_id: int, db: Session = Depends(get_db)):
         }
         for log in logs
     ]
+
+# ================= NOTIFICATION MODULE =================
+
+@app.get("/notifications/{user_id}")
+def get_notifications(user_id: int, db: Session = Depends(get_db)):
+    notifications = db.query(Notification).filter(
+        Notification.receiver_id == user_id,
+        Notification.status == "UNREAD",
+        Notification.type != "CASE_ASSIGNMENT"
+    ).order_by(Notification.created_at.desc()).all()
+
+    return [
+        {
+            "id": n.id,
+            "type": n.type,
+            "message": n.message,
+            "status": n.status,
+            "action": n.action,
+            "patient_id": n.patient_id,
+            "created_at": n.created_at
+        }
+        for n in notifications
+    ]
+
+@app.put("/notifications/read/{id}")
+def mark_read(id: int, db: Session = Depends(get_db)):
+    notification = db.query(Notification).filter(Notification.id == id).first()
+    if not notification:
+        raise HTTPException(status_code=404, detail="Notification not found")
+    notification.status = "READ"
+    db.commit()
+    return {"status": True}
+
+@app.put("/notifications/mark_all_read/{user_id}")
+def mark_all_read(user_id: int, db: Session = Depends(get_db)):
+    db.query(Notification).filter(
+        Notification.receiver_id == user_id,
+        Notification.status == "UNREAD",
+        Notification.type != "CASE_ASSIGNMENT"
+    ).update({"status": "READ"})
+    db.commit()
+    return {"status": True}

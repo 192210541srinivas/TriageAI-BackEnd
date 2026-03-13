@@ -49,6 +49,20 @@ class PatientCreate(BaseModel):
     allergies: Optional[str] = None
     
 
+class PatientClassifyRequest(BaseModel):
+    age: int
+    systolic: int
+    diastolic: int
+    heart_rate: int
+    temperature: float
+    spo2: int
+    respiratory_rate: int
+    avpu: str
+    symptoms: Optional[List[str]] = None
+    trauma_types: Optional[List[str]] = None
+    medical_conditions: Optional[List[str]] = None
+    email: Optional[EmailStr] = None
+
 class VitalsCreate(BaseModel):
     patient_id: int
     systolic: int
