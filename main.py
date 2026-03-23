@@ -9,7 +9,7 @@ from schemas import (
 ) 
 import re
 from sqlalchemy import func
-from case_classification import classify_case
+from triageai import predict_triage
 from fastapi_mail import FastMail, MessageSchema, ConnectionConfig
 import os
 import shutil
@@ -23,6 +23,7 @@ from datetime import datetime, timedelta
 from models import Notification
 from schemas import NotificationCreate, NotificationResponse
 from sqlalchemy.orm import joinedload
+
 
 
 # ---------------- EMAIL CONFIG ----------------
@@ -294,96 +295,123 @@ def add_patient(data: PatientCreate, admin_id: int, db: Session = Depends(get_db
     print(f"DEBUG: payload data={data.dict()}")
 
     try:
+        # ✅ Check duplicate email
         if db.query(Patient).filter(Patient.email == data.email).first():
-            print(f"DEBUG: Email already exists: {data.email}")
             raise HTTPException(status_code=400, detail="Patient email already exists")
 
-        # 🧠 Run AI Classification
-        print("DEBUG: Calling classify_case")
-        ai = classify_case({
-            "age": data.age,
-            "systolic": data.systolic,
-            "diastolic": data.diastolic,
-            "heart_rate": data.heart_rate,
-            "spo2": data.spo2,
-            "temperature": data.temperature,
-            "respiratory_rate": data.respiratory_rate,
-            "symptoms": data.symptoms,
-            "medical_conditions": data.medical_conditions,
-            "trauma_types": data.trauma_types,
-            "avpu": data.avpu
-        })
-        print(f"DEBUG: AI Result={ai}")
+        # 🧠 ---------------- AI PREDICTION ---------------- #
 
-        # Convert lists to JSON string
+        class TempPatient:
+            def __init__(self, data):
+                self.age = data.age
+                self.spo2 = data.spo2
+                self.heart_rate = data.heart_rate
+                self.bp_systolic = data.systolic
+                self.bp_diastolic = data.diastolic
+                self.respiratory_rate = data.respiratory_rate
+                self.temperature = data.temperature
+                self.avpu = data.avpu
+
+                self.symptoms = ", ".join(data.symptoms or [])
+                self.trauma_types = ", ".join(data.trauma_types or [])
+                self.medical_history = ", ".join(data.medical_conditions or [])
+                self.allergies = ", ".join(data.allergies or [])
+
+        temp_patient = TempPatient(data)
+
+        case_type, risk_score, probabilities, reasons = predict_triage(temp_patient)
+
+        print(f"DEBUG: AI Prediction = {case_type}")
+
+        # 🧠 ---------------- CONVERT DATA ---------------- #
+
         patient_data = data.dict()
+
         patient_data["symptoms"] = json.dumps(patient_data.get("symptoms") or [])
         patient_data["trauma_types"] = json.dumps(patient_data.get("trauma_types") or [])
         patient_data["medical_conditions"] = json.dumps(patient_data.get("medical_conditions") or [])
+        patient_data["allergies"] = json.dumps(patient_data.get("allergies") or [])
+        patient_data["medications"] = json.dumps(patient_data.get("medications") or [])
+
+        # 🧠 ---------------- GET ADMIN ---------------- #
 
         admin = db.query(User).filter(User.id == admin_id).first()
+
         if not admin:
-            print(f"DEBUG: Admin ID {admin_id} not found")
-            raise HTTPException(status_code=404, detail="User not found")
+            raise HTTPException(status_code=404, detail="Admin not found")
+
+        # 🧠 ---------------- SAVE PATIENT ---------------- #
 
         patient = Patient(
             **patient_data,
-            case_type=ai["case_type"],
+            case_type=case_type,
+            ai_risk_score=risk_score,
             hospital_id=admin.hospital_id,
             paramedic_id=admin.id,
-            ai_risk_score=ai["risk_score"],
             status="WAITING"
         )
 
         db.add(patient)
         db.commit()
         db.refresh(patient)
+
         print(f"DEBUG: Patient added with ID {patient.id}")
+
+        # 🧠 ---------------- ESCALATION ---------------- #
 
         if patient.case_type == "CRITICAL":
             check_admin_escalation(patient.hospital_id, db)
 
+        # 🧠 ---------------- RESPONSE ---------------- #
+
         return {
             "status": True,
             "patient_id": patient.id,
-            "case_type": ai["case_type"],
-            "risk_score": ai["risk_score"],
-            "probabilities": ai["probabilities"],
-            "explanation": ai["explanation"]
+            "case_type": case_type,
+            "risk_score": risk_score,
+            "probabilities": probabilities,
+            "explanation": reasons
         }
+
     except Exception as e:
         print(f"DEBUG: add_patient CRASH: {str(e)}")
         if isinstance(e, HTTPException):
             raise e
         raise HTTPException(status_code=500, detail=str(e))
+    
 
 # ---------------- CLASSIFY PATIENT (PRE-SUBMISSION) ----------------
 @app.post("/patients/classify")
-def classify_patient(data: PatientClassifyRequest):
-    try:
-        ai = classify_case({
-            "age": data.age,
-            "systolic": data.systolic,
-            "diastolic": data.diastolic,
-            "heart_rate": data.heart_rate,
-            "spo2": data.spo2,
-            "temperature": data.temperature,
-            "respiratory_rate": data.respiratory_rate,
-            "symptoms": data.symptoms,
-            "medical_conditions": data.medical_conditions,
-            "trauma_types": data.trauma_types,
-            "avpu": data.avpu
-        })
-        
-        return {
-            "status": True,
-            "case_type": ai["case_type"],
-            "risk_score": ai["risk_score"],
-            "explanation": ai["explanation"]
-        }
-    except Exception as e:
-        print(f"Classification error: {e}")
-        raise HTTPException(status_code=500, detail=str(e))
+def classify_patient(data: PatientCreate):
+
+    class TempPatient:
+        def __init__(self, data):
+            self.age = data.age
+            self.spo2 = data.spo2
+            self.heart_rate = data.heart_rate
+            self.bp_systolic = data.systolic
+            self.bp_diastolic = data.diastolic
+            self.respiratory_rate = data.respiratory_rate
+            self.temperature = data.temperature
+            self.avpu = data.avpu
+
+            self.symptoms = ", ".join(data.symptoms or [])
+            self.trauma_types = ", ".join(data.trauma_types or [])
+            self.medical_history = ", ".join(data.medical_conditions or [])
+            self.allergies = ", ".join(data.allergies or [])
+
+    temp = TempPatient(data)
+
+    case_type, risk_score, probabilities, reasons = predict_triage(temp)
+
+    return {
+        "status": True,
+        "case_type": case_type,
+        "risk_score": risk_score,
+        "probabilities": probabilities,
+        "explanation": reasons
+    }
+
 
 # ---------------- ADD VITALS ----------------
 @app.post("/vitals/add")
@@ -498,12 +526,11 @@ def get_action_logs(patient_id: int, db: Session = Depends(get_db)):
 def doctor_waiting_dashboard(doctor_id: int, db: Session = Depends(get_db)):
 
     doctor = db.query(User).filter(
-        User.id == doctor_id,
-        User.role == "doctor"
+        User.id == doctor_id
     ).first()
 
     if not doctor:
-        raise HTTPException(status_code=404, detail="Doctor not found")
+        raise HTTPException(status_code=404, detail="User not found")
 
     patients = db.query(Patient)\
         .options(joinedload(Patient.paramedic))\
@@ -738,8 +765,9 @@ def admin_add_user(admin_id: int, user: UserCreate, db: Session = Depends(get_db
 
     db.add(new_user)
     db.commit()
+    db.refresh(new_user)
 
-    return {"status": True, "message": "User created successfully"}
+    return {"status": True, "message": "User created successfully", "user_id": new_user.id}
 
 # ---------------- PATIENT ASSIGNED ----------------
 @app.post("/doctor/assign")
@@ -1583,43 +1611,6 @@ def get_my_patients(paramedic_id: int, db: Session = Depends(get_db)):
     ).all()
 
     return patients
-@app.post("/admin/add-user")
-def admin_add_user(admin_id: int, user: UserCreate, db: Session = Depends(get_db)):
-
-    admin = db.query(User).filter(
-        User.id == admin_id,
-        User.role == "admin"
-    ).first()
-
-    if not admin:
-        raise HTTPException(status_code=403, detail="Only admin allowed")
-
-    if user.role.lower() not in ["doctor", "paramedic"]:
-        raise HTTPException(status_code=400, detail="Invalid role")
-
-    if db.query(User).filter(User.email == user.email).first():
-        raise HTTPException(status_code=400, detail="Email already exists")
-
-    validate_password(user.password)
-
-    new_user = User(
-        name=user.name,
-        email=user.email,
-        role=user.role,
-        password=user.password,
-        phone=user.phone,
-        license_number=user.license_number,
-        department=user.department,
-        joined_date=user.joined_date,
-        hospital_id=admin.hospital_id,
-        status="ACTIVE",
-        is_approved=True # Changed to True for immediate access as it is added by Admin
-    )
-
-    db.add(new_user)
-    db.commit()
-
-    return {"status": True, "message": "User created successfully"}
 
 
 
@@ -1830,6 +1821,7 @@ def get_doctor_patients(doctor_id: int, db: Session = Depends(get_db)):
             "ai_risk_score": p.ai_risk_score,
             "status": p.status,
             "doctor_id": p.assigned_doctor_id,
+            "paramedic_id": p.paramedic_id,
             "paramedic_name": p.paramedic.name if p.paramedic else None,
             "created_at": p.created_at if hasattr(p, 'created_at') else None
         }

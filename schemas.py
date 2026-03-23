@@ -29,7 +29,7 @@ class PatientCreate(BaseModel):
     gender: str
     phone: str
     address: str
-    email: EmailStr
+    email: str
 
     chief_complaint: Optional[str] = None   # 🔥 ADD THIS
 
@@ -45,8 +45,8 @@ class PatientCreate(BaseModel):
     symptoms: Optional[List[str]] = None
     trauma_types: Optional[List[str]] = None
     medical_conditions: Optional[List[str]] = None
-    medications: Optional[str] = None
-    allergies: Optional[str] = None
+    medications: Optional[List[str]] = []
+    allergies: Optional[List[str]] = []
     
 
 class PatientClassifyRequest(BaseModel):
