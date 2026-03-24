@@ -970,6 +970,7 @@ def get_patient_detail(patient_id: int, db: Session = Depends(get_db)):
         "address": patient.address,
         "email": patient.email,
         "chief_complaint": patient.chief_complaint,
+        "bp": f"{patient.systolic}/{patient.diastolic}",
         "systolic": patient.systolic,
         "diastolic": patient.diastolic,
         "heart_rate": patient.heart_rate,
@@ -989,6 +990,10 @@ def get_patient_detail(patient_id: int, db: Session = Depends(get_db)):
         "paramedic_name": patient.paramedic.name if patient.paramedic else "Unknown",
         "created_at": patient.created_at if hasattr(patient, 'created_at') else None
     }
+
+@app.get("/patients/{patient_id}")
+def get_patient_profile(patient_id: int, db: Session = Depends(get_db)):
+    return get_patient_detail(patient_id, db)
 
 # ---------------- Admin Sees Available Doctors ----------------
 @app.get("/admin/available-external-doctors/{admin_id}")
@@ -1805,6 +1810,7 @@ def get_doctor_patients(doctor_id: int, db: Session = Depends(get_db)):
             "address": p.address,
             "email": p.email,
             "chief_complaint": p.chief_complaint,
+            "bp": f"{p.systolic}/{p.diastolic}",
             "systolic": p.systolic,
             "diastolic": p.diastolic,
             "heart_rate": p.heart_rate,
